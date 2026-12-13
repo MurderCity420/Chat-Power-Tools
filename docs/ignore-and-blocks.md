@@ -47,6 +47,16 @@ The **Search / filter** box next to the Ignore field narrows the list — it mat
 
 > The automatic **block-list sync** and **re-block** options (Auto-sync "You Block" → Ignored, Sync now, Auto re-block accounts set to Blocked) now live on the **[Advanced → Blocking](features.md#blocking)** tab.
 
+The same ignored message in two of the modes (**Invisible** removes the line completely):
+
+| Collapsed: click to reveal |
+|:---:|
+| ![Collapsed: click to reveal](../screenshots/ignored-collapsed.png) |
+
+| Blurred: hover to reveal |
+|:---:|
+| ![Blurred: hover to reveal](../screenshots/ignored-blurred.png) |
+
 ---
 
 ## The master block list
@@ -96,6 +106,12 @@ Buttons:
 - **Unblock all guests** — releases every guest block now.
 - **Remove N duplicate block(s)** — shown only when the site lists someone more than once. It never runs by itself.
 
+**Combine names…**: pick the name they use now, tick their old names, then **Combine**.
+
+| Combine names into one person |
+|:---:|
+| ![Combine names into one person](../screenshots/combine-names.png) |
+
 ### "Same network as a block"
 
 The site also hides anyone on the same network as someone you blocked. The user list marks such a person **same network as a block**, with a **Show** button. You did not block that account.
@@ -105,6 +121,14 @@ The site also hides anyone on the same network as someone you blocked. The user 
 ## Private block notes
 
 In the site's **Block** box, leave "report this user" on **No** and type why you're blocking them (up to 150 characters). It is saved in your list and in the site's *Private Notes About This User* box, and is **not** sent as a report. With **Yes** the text is your report to the site, as before. Guests aren't kept on your list, so a note on a guest only shows on the site's page.
+
+1. Open the user menu and click **BLOCK**.
+2. Leave "report this user" on **No** and type your note.
+3. Click **Block**.
+
+| The user menu | The note in the Block box |
+|:---:|:---:|
+| ![The user menu](../screenshots/user-menu.png) | ![The note in the Block box](../screenshots/block-note.png) |
 
 ---
 

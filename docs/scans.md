@@ -11,3 +11,7 @@
 | **Refresh Block You** | Redraws who blocks you. The chat server sends this list live, so it can't be fetched on demand | — |
 
 A rescan never removes anyone from your block list; see [The master block list](ignore-and-blocks.md#the-master-block-list).
+
+| Settings → Data → Scans |
+|:---:|
+| ![Settings → Data → Scans](../screenshots/data-scans.png) |

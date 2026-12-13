@@ -16,6 +16,10 @@ You can pair **Export/Import** (a manual safety copy) with *either* of the other
 
 > ⚠️ **Don't use Tampermonkey's *Browser Sync* option for Chat Power Tools.** That feature (Settings → *Sync via browser storage*) rides on the browser's tiny sync-storage quota (~100 KB), and CPT's data — your block list, cam templates, and logs — is far larger. It can sync only partially or fail silently. Use **Cloud backup** (Google Drive / OneDrive / Dropbox / WebDAV) instead, which has no such limit. **"Cloud backup" and "Browser Sync" are different Tampermonkey features — use Cloud backup.**
 
+| Statistics | Cloud Backup |
+|:---:|:---:|
+| ![Statistics](../screenshots/data-statistics.png) | ![Cloud Backup](../screenshots/data-cloud.png) |
+
 ---
 
 ## Quick comparison
@@ -53,6 +57,10 @@ The simplest option — no accounts or setup required.
 **What it backs up:** everything Chat Power Tools stores — favorites, tiers, keywords, alerts, fan-mail templates, feature toggles, and the full user list.
 
 **What it doesn't back up:** the Tampermonkey script itself, the diagnostic log, or any other userscripts.
+
+| Import / Export |
+|:---:|
+| ![Import / Export](../screenshots/data-import-export.png) |
 
 ---
 
@@ -112,3 +120,7 @@ Firebase gives you near-real-time, automatic two-way sync between browsers. When
 **Setup:** see [Firebase Sync](firebase-sync.md)
 
 > ⚠️ Don't enable Firebase at the same time as browser cloud backup. See the note at the top of this page.
+
+| The Firebase sub-tab |
+|:---:|
+| ![The Firebase sub-tab](../screenshots/data-firebase.png) |

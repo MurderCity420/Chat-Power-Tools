@@ -19,6 +19,16 @@ The **Add favorite** box and the **Favorites & Friends** list below the sub-tabs
 
 Type a username and click **Add**, or use the in-chat menu: click a user's name/avatar and choose **FAVORITE**. Remove anyone from the list with the **Remove** button. The **Search / filter** box next to Add narrows the list below — it matches current names **and** former usernames.
 
+**Example:** type `rileyfox`, click **Add**, and their messages and user-list row are highlighted from then on:
+
+| A favorite's message in chat |
+|:---:|
+| ![A favorite's message in chat](../screenshots/favorites-highlight.png) |
+
+| A favorite in the room user list |
+|:---:|
+| ![A favorite in the room user list](../screenshots/favorites-userlist.png) |
+
 ---
 
 ## The Favorites & Friends list
@@ -62,17 +72,25 @@ For custom colours, the swatches sit in a single row; the small **+** to the rig
 
 A **Transparency** slider next to the swatches controls how see-through the fill is.
 
+| The User List Highlight sub-tab |
+|:---:|
+| ![The User List Highlight sub-tab](../screenshots/favorites-userlist-tab.png) |
+
 ### Who gets highlighted
 
 Each sub-tab has its own **Highlight** radio choosing who it applies to: **Both** (default), **Favorites only**, or **Friends only** — so (for example) chat can highlight everyone while the user list highlights only Favorites.
 
 ### Room-entry ticker
 
-In **Settings → Features** is **Show ticker when friend/Fav joins room**. It has no scope of its own — it follows the **Highlight: Both / Favorites only / Friends only** radio on **Favorites → Chat Highlight**, so "who" is answered in one place for both the highlight and the ticker.
+In **Settings → Advanced**, under **Ticker filters**, is **Friends Join Room** (friends and favorites). It has no scope of its own — it follows the **Highlight: Both / Favorites only / Friends only** radio on **Favorites → Chat Highlight**, so "who" is answered in one place for both the highlight and the ticker.
 
-When on, the moment a matching friend or favorite joins the room a ticker line appears in the chat, in the same font as the rating, roll and token tickers, saying whether they are a Friend, Favorite or both. Only you see it. It is highlighted with the **Alerts** tab's highlight style and color.
+When on, the moment a matching friend or favorite joins the room a ticker line appears in the chat, in the same font as the rating, roll and token tickers, saying **(Friend)** or **(Favorite)**. Someone who is both shows as Friend. Only you see it. It is highlighted with the **Alerts** tab's highlight style and color.
 
 This only fires for someone actually **joining while you're already in the room** — it does not fire for the room's existing roster when you first log in or switch rooms (that would be a wall of lines, not a useful signal), and it never fires for your own account. A short cooldown per person also prevents a flaky connection from re-announcing the same rejoin repeatedly.
+
+| What you see when a favorite joins |
+|:---:|
+| ![What you see when a favorite joins](../screenshots/friend-join-ticker.png) |
 
 ### User List Highlight notes
 
@@ -88,6 +106,7 @@ Each row in the Favorites & Friends list has a **🎨** button (in its own colum
 
 Changing any style or colour re-applies instantly to messages/rows already on screen.
 
-| A favorited user's message highlighted |
+| Colors for one person |
 |:---:|
-| ![Favorite highlight example](../screenshots/highlight-types.png) |
+| ![Colors for one person](../screenshots/favorite-colors.png) |
+

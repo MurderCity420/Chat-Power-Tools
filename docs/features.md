@@ -14,10 +14,6 @@
 
 The controls appear in this order:
 
-- **Reconnect by itself after a dropped connection** — answers "Reconnect now?" after a 5 second countdown, at most 3 times in 10 minutes. Not after a kick or a sign-in elsewhere.
-- **Recognise people who changed their name** — see [Names and renames](#names-and-renames).
-- **Re-cam after a reconnect or blip** — see [Re-cam](#re-cam).
-- **Re-cam others who crash** — see [Re-cam](#re-cam).
 - **Smart font color correction** — detects your chat background and rewrites incoming message colors that don't have enough contrast (keeps the hue; affects only your view).
 - **Full Dark Mode** — dark theme for the site's member and pop-out pages (My Account, profiles, videos, blocked users, fan mail), which the site always shows in light mode.
 - **Smiley picker** — replaces the default smiley popup with a categorized, searchable picker (main chat and IM windows). Its **Images** tab lets you paste an image link, preview it, and insert it.
@@ -25,7 +21,6 @@ The controls appear in this order:
 - **Scroll Lock** — a floating jump-to-bottom arrow appears when scroll lock is on and you've scrolled up. Optional **auto-disable after N seconds** (same row).
 - **Input helpers** — a live character counter by the input; turns red as you approach the server limit.
 - **Hide Ignored/Blocked users** — hides them from the room user list.
-- **Show ticker when friend/Fav joins room** — a chat line only you see. See [Favorites](favorites.md#room-entry-ticker).
 - **Bulk Mail Manager** — checkboxes plus Bulk Delete / Bulk Move on the site's Mail page.
 - **Holiday color effects** — holiday colors on usernames on special days. The holiday icon and tooltip stay either way.
 - **Fan Mail template picker** — templates and subjects for fan mail. See [Automations → Fan mail](automations.md#fan-mail).
@@ -39,11 +34,55 @@ The controls appear in this order:
 |:---:|
 | ![Emoji picker](../screenshots/emoji-picker.png) |
 
+| The picker's Images tab |
+|:---:|
+| ![The picker's Images tab](../screenshots/emoji-picker-images.png) |
+
+### Examples
+
+**Translation** — foreign messages are replaced; click **文A** to see the original:
+
+| Translated messages |
+|:---:|
+| ![Translated messages](../screenshots/translate-inbound.png) |
+
+**Write in another language** — click the translate button in the top bar, pick a language, type, then press the hotkey:
+
+| Choosing a language |
+|:---:|
+| ![Choosing a language](../screenshots/translate-picker.png) |
+
+**Conversions** — click **⇄** to switch a value to your units:
+
+| Measurements detected in chat |
+|:---:|
+| ![Measurements detected in chat](../screenshots/conversions.png) |
+
+**Image links** — from a site that is not on the trusted list, the picture loads only when you click, because loading it shows that site your IP address:
+
+| Before loading |
+|:---:|
+| ![Before loading](../screenshots/image-click-to-load.png) |
+
+| After loading |
+|:---:|
+| ![After loading](../screenshots/image-preview.png) |
+
+**Scroll Lock** — the round arrow takes you back to the newest message:
+
+| Scrolled up with scroll lock on |
+|:---:|
+| ![Scrolled up with scroll lock on](../screenshots/scroll-lock.png) |
+
 ---
 
 ## Cams tab
 
 **Settings → Cams** holds everything about the webcam area:
+
+| Settings → Cams |
+|:---:|
+| ![Settings → Cams](../screenshots/cams-tab.png) |
 
 ### Self cam position
 
@@ -94,6 +133,20 @@ Turn saved layouts into **docks** your cams snap to, then drag cams between dock
 
 **Templates** — the manager has **+ Add**, **Save**, per-row **up/down / Edit / delete**, and **Copy current cam positions** (captures your open floating cams). Up to **12 docks**, each with Top/Left/Height/Width (px); overlapping docks block **Save** until separated.
 
+**Example:** pick **4 Cams (2x2 Medium)** from the dropdown in the top bar, then open cams; each takes the next free dock. The pictures here use a test pattern.
+
+| A cam open with a layout selected |
+|:---:|
+| ![A cam open with a layout selected](../screenshots/cam-layout.png) |
+
+| The Templates window |
+|:---:|
+| ![The Templates window](../screenshots/cam-templates.png) |
+
+| A docked cam and its buttons | Video Stats on Hover |
+|:---:|:---:|
+| ![A docked cam and its buttons](../screenshots/cam-docked.png) | ![Video Stats on Hover](../screenshots/cam-video-stats.png) |
+
 ## Pop-Out Cam Window
 
 Mirrors your floating cams into a separate, movable browser window (drag it to a second monitor). It has **its own checkbox** here, independent of Floating Cam Docks. Ticking it adds a **⤢ pop-out toggle** next to the shield icon; click that toggle to open/close the window (it glows blue while open).
@@ -105,6 +158,13 @@ Mirrors your floating cams into a separate, movable browser window (drag it to a
 - Closing the window (or unticking the box) returns those cams to the main chat.
 
 > The pop-out is a normal pop-up window, so it must be opened by **clicking the toggle** (it can't auto-open after a reload) and Chrome may show a thin address strip. Allow pop-ups for the site if nothing opens. Chrome/Edge only.
+
+1. Tick **Pop-Out Cam Window**, then click **⤢** in the top bar.
+2. On a cam, click **Move to Pop-Out Window**.
+
+| A cam in the pop-out window |
+|:---:|
+| ![A cam in the pop-out window](../screenshots/popout-cam-window.png) |
 
 ## Multi-IM
 
@@ -124,16 +184,22 @@ Combines your open IMs into one tabbed panel. Ticking the box adds a **💬 togg
 
 > Like the cam pop-out, the IM window must be opened by clicking its toggle and won't auto-reopen after a reload.
 
+| Two IMs in one box, one tab each |
+|:---:|
+| ![Two IMs in one box, one tab each](../screenshots/multi-im.png) |
+
 ---
 
 ## Re-cam
+
+Turned on under **Settings → Advanced → Recovery**, along with **Reconnect by itself after a dropped connection** (answers "Reconnect now?" after a 5 second countdown, at most 3 times in 10 minutes; not after a kick or a sign-in elsewhere).
 
 - **After a reconnect or blip** — keeps track of who you're watching and where. After a reconnect those cams reopen in the same spots. After a blip (your viewers drop while your cam is on, or your cams freeze together) a small box offers **Re-cam**. The same if you start to close the tab and then cancel, which makes the site shut your cams. Your own webcam only starts when you click.
 - **Others who crash** — if someone you're watching drops all their viewers, loses their cam or leaves, and is camming again within your wait time (60–120 seconds), their cam reopens in the same spot. Not if you closed it or changed rooms, and at most 3 times in 10 minutes per person.
 
 ## Names and renames
 
-- **Recognise renamed people** — reads each new member's profile once (one a second) and remembers name and UID on that PC. If that UID is one you know under another name, the records are combined and they're tagged **fka** in the user list. The UID is also read before any block. **Blocks → Combine names…** joins names you know are one person.
+- **Recognise renamed people** — always on. It reads each new member's profile once (one a second) and remembers name and UID on that PC. If that UID is one you know under another name, the records are combined and they're tagged **fka** in the user list. The UID is also read before any block. **Blocks → Combine names…** joins names you know are one person.
 - **Former names (FKA)** — each account is kept as one record under its current name. See old names with **FKA Names** in the user menu, or the ▾ after the username on a profile page.
 - **Your own rename** — your lists, blocks, settings and logs follow you to a new username, on this PC and in Firebase. For an older rename use **Settings → Data → Import / Export → Move data from my old name**. The two are combined, never overwritten.
 
@@ -145,6 +211,14 @@ In the cam's gear → **Video**, besides your webcams the list has **Be right ba
 - As with changing cameras, nothing changes until you press **Close**; the red X leaves things as they were. Your own preview shows what viewers get.
 - If you press Chrome's **Stop sharing**, viewers get the card, never your camera. Your microphone stays as it was.
 - To allow screen capture, the script also runs on the chat's websites (only to give the chat frame that permission).
+
+| Webcam Settings | Card chosen: click ⚙ |
+|:---:|:---:|
+| ![Webcam Settings](../screenshots/webcam-settings.png) | ![Card chosen: click ⚙](../screenshots/webcam-card-selected.png) |
+
+| Setting up the card |
+|:---:|
+| ![Setting up the card](../screenshots/card-settings.png) |
 
 ## Friends online, block notes, site changes
 

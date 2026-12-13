@@ -32,6 +32,10 @@ This is the first thing to grab when reporting a problem — open the tab, **Dow
 
 **Settings → Viewers** lists who watched your cam, when they started and stopped, and why. Kept 3 days, with **Refresh**, **Download .txt**, **Clear log**, and **↑ Push / ↓ Pull Viewers** when Firebase is on.
 
+| Settings → Viewers |
+|:---:|
+| ![Settings → Viewers](../screenshots/viewers-tab.png) |
+
 ---
 
 ## Friend (Stars) sync

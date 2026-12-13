@@ -2,7 +2,7 @@
 
 A feature-rich Tampermonkey userscript for the **Chat Site** that adds an unlimited ignore list, a block list with no limit, keyword filtering, favorites, mention alerts, cam tools, translation, games, and much more. Everything is stored on your own computer; no server of ours is involved.
 
-![Power Tools panel tabs](screenshots/panel-tabs.png)
+![Power Tools panel](screenshots/panel-overview.png)
 
 ---
 

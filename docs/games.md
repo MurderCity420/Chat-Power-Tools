@@ -14,6 +14,20 @@ The **Fun** tab runs dice games in the room. You are the host: the game posts it
 
 Keep the tab open while a game runs.
 
+| Fun → Games |
+|:---:|
+| ![Fun → Games](../screenshots/games-tab.png) |
+
+**Example, Magic Number:** click **⚙**, set the number (blank picks one), the time limit and the prize, **Save**, then **▶ Start**.
+
+| Magic Number settings | Roll-Off settings |
+|:---:|:---:|
+| ![Magic Number settings](../screenshots/game-settings-magic.png) | ![Roll-Off settings](../screenshots/game-settings-rolloff.png) |
+
+| While it runs | Cancelling |
+|:---:|:---:|
+| ![While it runs](../screenshots/game-running.png) | ![Cancelling](../screenshots/game-cancel.png) |
+
 ## The games
 
 | Game | How it is won |
@@ -34,3 +48,7 @@ Keep the tab open while a game runs.
 ## Recent winners
 
 **Fun → Stats** lists past winners with the game, result, prize and time. **Clear All** empties it.
+
+| Fun → Stats |
+|:---:|
+| ![Fun → Stats](../screenshots/games-stats.png) |

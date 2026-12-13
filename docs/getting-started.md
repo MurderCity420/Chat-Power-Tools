@@ -7,6 +7,7 @@ Once installed, Chat Power Tools adds a few controls to the Chat Site's top bar.
 | The shield opens the Power Tools panel |
 |:---:|
 | ![Shield icon and panel](../screenshots/shield-icon.png) |
+| ![The open panel](../screenshots/panel-overview.png) |
 
 Click it to open (or close) the **Power Tools** panel.
 
@@ -21,6 +22,12 @@ Click it to open (or close) the **Power Tools** panel.
 | **Translate** | [Write in another language](features.md#user-interface) |
 | **⤢** | Opens the [pop-out cam window](features.md#pop-out-cam-window) (when ticked) |
 | **💬** | Opens [Multi-IM](features.md#multi-im) (when ticked) |
+
+| Multi-IM, pop-out cam window, cam layout, Stop and Translate |
+|:---:|
+| ![Multi-IM, pop-out cam window, cam layout, Stop and Translate](../screenshots/top-controls.png) |
+
+These appear once the matching feature is on.
 
 ---
 
@@ -38,9 +45,9 @@ Left to right, the tabs are: **Alerts, Favorites, Automations, Fun, Ignored, Blo
 | **Ignored** | Per-user Alerts / Ignored settings — [docs](ignore-and-blocks.md) |
 | **Blocks** | Your block list, who blocks you, names to combine — [docs](ignore-and-blocks.md) |
 | **Settings → Filters** | Redact or hide words — [docs](keywords.md) |
-| **Settings → Features** | Re-cam, emoji picker, translation, tickers… — [docs](features.md) |
+| **Settings → Features** | Emoji picker, dark mode, translation, conversions… — [docs](features.md) |
 | **Settings → Cams** | Your webcam, cam docks, pop-outs, viewers — [docs](features.md#cams-tab) |
-| **Settings → Advanced** | Ticker filters, chat tweaks, blocking options — [docs](advanced.md) |
+| **Settings → Advanced** | Ticker filters, chat tweaks, re-cam and reconnect, blocking — [docs](advanced.md) |
 | **Settings → Data** | Backup, restore, scans & Firebase sync — [docs](data.md) |
 | **Settings → Log / Viewers** | What the tool did, and who watched your cam — [docs](logs-and-sync.md) |
 

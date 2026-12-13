@@ -23,6 +23,8 @@ Add other words that should ping you — nicknames, a shortened first name, comm
 - Matching is **whole-word and case-insensitive**: a keyword of `ag` fires only on a standalone "ag", never inside "again" or "agree".
 - Useful for short nicknames that would otherwise cause false pings.
 
+**Example:** your name is `alex42` but people call you "Ali". Type `ali`, click **Add**, and "ali, you around?" now alerts you.
+
 ---
 
 ## Highlight style
@@ -39,6 +41,24 @@ Choose how a message that mentions you is marked:
 
 **Highlight color** works exactly like the [Favorites](favorites.md#highlight-style--color) tab: pick **Senders color** (the mentioner's own name colour) or **Custom color** with up to **6** colours (the small **+** adds one, each swatch has a **×**). **One colour** = a flat colour; **2–6** switch on the multi-colour effects — Subtle/Strong/Box **cycle** one colour per message, **Pixie dust** uses all at once, and **Bold** rainbows the letters.
 
+What each style looks like when `alex42` is mentioned:
+
+| Subtle |
+|:---:|
+| ![Subtle](../screenshots/alert-subtle.png) |
+
+| Strong highlight |
+|:---:|
+| ![Strong highlight](../screenshots/alert-highlight.png) |
+
+| Bold |
+|:---:|
+| ![Bold](../screenshots/alert-bold.png) |
+
+| Box |
+|:---:|
+| ![Box](../screenshots/alert-box.png) |
+
 
 ---
 
@@ -53,9 +73,6 @@ Next to the **▶ play button** is a **chime picker** with many options — Clas
 - **Flash the Browser tab** — flashes `🔔 Mention!` in the tab title when the tab is in the background.
 - A small **▶ play button** to the right of the **Alert behavior** heading plays the selected chime so you can check your volume.
 
-| Alert highlights in chat |
-|:---:|
-| ![Mention highlight example](../screenshots/highlight-types.png) |
 
 ---
 

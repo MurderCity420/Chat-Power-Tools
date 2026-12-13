@@ -22,6 +22,16 @@ When someone rates you, automatically rate them back the same score.
 
 A short random delay is added before the rate-back so it doesn't look scripted.
 
+| The Automations tab |
+|:---:|
+| ![The Automations tab](../screenshots/automations-tab.png) |
+
+Tick a feature to show its choices:
+
+| With features turned on |
+|:---:|
+| ![With features turned on](../screenshots/automations-tab-enabled.png) |
+
 ---
 
 ## Auto booms
@@ -51,6 +61,20 @@ Each message is limited to 100 characters.
 
 > A few special back-to-back combos (e.g. certain lucky pairs) are also handled automatically when Auto booms is on. These aren't configurable.
 
+**Examples:** a **Diamond** slot boom → "Ooh, shiny! Diamond boom!"; a roll of **69** → "Nice roll!"; `4` then `20` back to back → "Happy 4:20, you two!"
+
+| Slots |
+|:---:|
+| ![Slots](../screenshots/booms-slots.png) |
+
+| 2 Digit Dice |
+|:---:|
+| ![2 Digit Dice](../screenshots/booms-dice.png) |
+
+| Back2Back Dice |
+|:---:|
+| ![Back2Back Dice](../screenshots/booms-back2back.png) |
+
 ---
 
 ## Auto reply
@@ -79,6 +103,12 @@ Add new rules from the row at the top; edit or remove existing ones with the ico
 
 A short random delay is added before each reply, and the same minimum-gap rule as Auto booms keeps replies from flooding chat. Only **one reply is sent per incoming message**, even if several rules match.
 
+**Example:** match `good morning`, reply "Good morning! Coffee is on me".
+
+| Reply rules |
+|:---:|
+| ![Reply rules](../screenshots/replies-config.png) |
+
 ---
 
 ## Auto tip replies
@@ -100,6 +130,12 @@ Click **Configure tip replies…** to manage rules. Each rule has:
 
 A **named** rule always wins over **Default**; if several rules match the same tipper and amount, one is chosen **at random** (so you can add several variations). A **filter** box above the list narrows it by name, and each row has **edit** and **delete** icons. If a listed tipper renames on the site, the rule follows them automatically.
 
+**Example:** `Default` 1–99 for a normal thank-you, `Default` 100 and up for a bigger one, and a rule of its own for a regular.
+
+| Tip reply rules |
+|:---:|
+| ![Tip reply rules](../screenshots/tip-replies-config.png) |
+
 ---
 
 ## Fan mail
@@ -119,6 +155,14 @@ When ON, two buttons appear:
 - **Subject** — optional, max 50 characters. If left blank, a random subject from the Subjects pool is used.
 - **Tokens** — the tokens for the mail.
 - **Message** — required.
+
+| Your templates | A filled-in template |
+|:---:|:---:|
+| ![Your templates](../screenshots/fanmail-templates.png) | ![A filled-in template](../screenshots/fanmail-editor.png) |
+
+| Random subjects |
+|:---:|
+| ![Random subjects](../screenshots/fanmail-subjects.png) |
 
 ### How it's used
 
