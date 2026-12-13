@@ -36,7 +36,7 @@ A feature-rich Tampermonkey userscript for the **Chat Site** that adds an unlimi
 | **Automations** | Auto rate-back, booms, replies, tip replies — with one Stop button |
 | **Games** | Run dice games in the room from a panel |
 | **Smart Fonts & Dark Mode** | No unreadable font colors; dark member pages |
-| **Image previews & emoji picker** | Thumbnails for image links; a searchable smiley picker |
+| **Media previews & emoji picker** | Previews for picture and social media links; a searchable smiley picker |
 | **Sync** | Optional Firebase sync between your computers |
 
 

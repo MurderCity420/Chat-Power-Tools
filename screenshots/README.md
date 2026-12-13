@@ -54,9 +54,11 @@ Every username in these pictures is made up, and camera pictures are a test patt
 | `ignored-blurred.png` | ignore-and-blocks |
 | `ignored-collapsed.png` | ignore-and-blocks |
 | `ignored-tab.png` | ignore-and-blocks |
-| `image-click-to-load.png` | features |
+| `image-lightbox.png` | features |
 | `image-preview.png` | features |
 | `install-confirm.png` | installation |
+| `media-player.png` | features |
+| `media-previews.png` | features |
 | `keywords-redacted.png` | keywords |
 | `keywords-tab.png` | keywords |
 | `log-tab.png` | logs-and-sync |

@@ -17,7 +17,7 @@ The controls appear in this order:
 - **Smart font color correction** — detects your chat background and rewrites incoming message colors that don't have enough contrast (keeps the hue; affects only your view).
 - **Full Dark Mode** — dark theme for the site's member and pop-out pages (My Account, profiles, videos, blocked users, fan mail), which the site always shows in light mode.
 - **Smiley picker** — replaces the default smiley popup with a categorized, searchable picker (main chat and IM windows). Its **Images** tab lets you paste an image link, preview it, and insert it.
-- **Show image link previews in chat** — pasted image/gif links (direct, Reddit, Imgur, Giphy, Redgifs) show as a small thumbnail with the direct link above it. Click to view full size.
+- **Show media previews in chat** — picture links from [trusted sites](#image-links-and-trusted-sites) and [social media links](#social-media-posts-and-videos) show a small preview with the link above it.
 - **Scroll Lock** — a floating jump-to-bottom arrow appears when scroll lock is on and you've scrolled up. Optional **auto-disable after N seconds** (same row).
 - **Input helpers** — a live character counter by the input; turns red as you approach the server limit.
 - **Hide Ignored/Blocked users** — hides them from the room user list.
@@ -58,15 +58,7 @@ The controls appear in this order:
 |:---:|
 | ![Measurements detected in chat](../screenshots/conversions.png) |
 
-**Image links** — from a site that is not on the trusted list, the picture loads only when you click, because loading it shows that site your IP address:
-
-| Before loading |
-|:---:|
-| ![Before loading](../screenshots/image-click-to-load.png) |
-
-| After loading |
-|:---:|
-| ![After loading](../screenshots/image-preview.png) |
+See also [Image links and trusted sites](#image-links-and-trusted-sites).
 
 **Scroll Lock** — the round arrow takes you back to the newest message:
 
@@ -75,6 +67,83 @@ The controls appear in this order:
 | ![Scrolled up with scroll lock on](../screenshots/scroll-lock.png) |
 
 ---
+
+## Image links and trusted sites
+
+Showing a picture tells the site that holds it your IP address, so Chat Power Tools only loads pictures from the well-known sites below. A link to anywhere else stays plain text and nothing is fetched from it.
+
+| Thumbnail in chat | Click for full size |
+|:---:|:---:|
+| ![Thumbnail in chat](../screenshots/image-preview.png) | ![Full size over the chat](../screenshots/image-lightbox.png) |
+
+- Click a **picture** to see it full size over the chat; click outside it or press **Esc** to close. Middle-click the link to open it in a tab instead.
+- The full-size view has **Open in new tab ↗** and **✕** at the top.
+- If a picture can't be loaded, the link stays and opens in a new tab.
+
+**Which links work:** direct picture links (ending in `.jpg`, `.png`, `.gif`, `.webp`, `.bmp` or `.svg`), plus Reddit `/media` links, Giphy GIF pages, single-picture Imgur pages and Redgifs watch pages. Other page links, such as albums, galleries or a `gyazo.com/…`, `ibb.co/…`, `postimg.cc/…` or Flickr photo page, stay plain text: copy the picture's own address instead.
+
+### The trusted sites
+
+A site's subdomains are included (`i.imgur.com` counts as `imgur.com`).
+
+**Tested, pictures show:**
+
+| Site | Domains |
+|---|---|
+| Imgur | `imgur.com` |
+| Reddit | `redd.it`, `reddit.com`, `redditmedia.com`, `redditstatic.com` |
+| Redgifs | `redgifs.com` |
+| Giphy | `giphy.com` |
+| Tenor | `tenor.com` |
+| ImgBB | `ibb.co` |
+| Postimages | `postimg.cc` |
+| imgbox | `imgbox.com` |
+| Freeimage.host | `iili.io` |
+| Catbox | `catbox.moe` |
+| Flickr | `flickr.com`, `staticflickr.com` |
+| Pinterest | `pinimg.com` |
+| X (Twitter) pictures | `twimg.com` |
+| Discord | `discordapp.com` |
+| Tumblr | `tumblr.com` |
+| Wikipedia / Wikimedia | `wikipedia.org`, `wikimedia.org` |
+| Google user pictures | `googleusercontent.com` |
+| The chat sites | `cammedia.com`, `omgchat.com` |
+
+**Trusted, but only partly or not yet confirmed** (if a site refuses, you get the link):
+
+| Domains | What we saw |
+|---|---|
+| `erome.com`, `phncdn.com`, `imagefap.com` | The site's own graphics embed; posted pictures were not tested |
+| `gyazo.com`, `prnt.sc`, `prntscr.com`, `discordapp.net` | The sample links we had did not load |
+| `motherless.com`, `motherlessmedia.com`, `sex.com` | Not tested |
+
+## Social media posts and videos
+
+Links to posts and videos on the sites below show a small preview, or a card with the site's name where there is no preview picture. Click it and the site's own player opens on top of the chat, with **Open in new tab ↗** and **✕** (Esc or clicking outside also close it, and the sound stops).
+
+| In chat | After a click |
+|:---:|:---:|
+| ![Previews in chat](../screenshots/media-previews.png) | ![A video playing over the chat](../screenshots/media-player.png) |
+
+| Site | Links that work | Preview | Click |
+|---|---|---|---|
+| YouTube | videos, Shorts, `youtu.be` | picture | plays over the chat |
+| Instagram | posts and reels | picture | over the chat |
+| X (Twitter) | a post's own link | picture if the post has one, else a card | over the chat |
+| TikTok | full `tiktok.com/@name/video/…` links | card | over the chat |
+| Facebook | videos and reels | card | over the chat |
+| Vimeo | videos | picture | over the chat |
+| Streamable | videos | picture | over the chat |
+| Twitch | clips | card | over the chat |
+| Redgifs | watch links | picture | over the chat |
+| Bluesky | posts | picture if the post has one, else a card | over the chat |
+| Spotify | tracks, albums, playlists, episodes | cover | over the chat |
+| SoundCloud | tracks | cover | over the chat |
+| Dailymotion | videos | picture | **new tab** |
+
+Short links (`t.co`, `vm.tiktok.com`, `fb.watch`), profile pages, Threads and every other site stay plain text. A private or deleted post shows the site's own "not available" message.
+
+**Privacy:** showing a preview picture tells that site your IP address, the same as for pictures. A card contacts nothing until you click it. The player loads only when you click.
 
 ## Cams tab
 
