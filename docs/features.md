@@ -80,13 +80,11 @@ Showing a picture tells the site that holds it your IP address, so Chat Power To
 - The full-size view has **Open in new tab ↗** and **✕** at the top.
 - If a picture can't be loaded, the link stays and opens in a new tab.
 
-**Which links work:** direct picture links (ending in `.jpg`, `.png`, `.gif`, `.webp`, `.bmp` or `.svg`), plus Reddit `/media` links, Giphy GIF pages, single-picture Imgur pages and Redgifs watch pages. Other page links, such as albums, galleries or a `gyazo.com/…`, `ibb.co/…`, `postimg.cc/…` or Flickr photo page, stay plain text: copy the picture's own address instead.
+**Which links work:** direct picture links (ending in `.jpg`, `.png`, `.gif`, `.webp`, `.bmp` or `.svg`), plus Reddit `/media` links, Giphy GIF pages, single-picture Imgur pages and Redgifs watch pages. Other page links, such as albums, galleries or an `ibb.co/…`, `postimg.cc/…` or Flickr photo page, stay plain text: copy the picture's own address instead.
 
 ### The trusted sites
 
 A site's subdomains are included (`i.imgur.com` counts as `imgur.com`).
-
-**Tested, pictures show:**
 
 | Site | Domains |
 |---|---|
@@ -107,15 +105,8 @@ A site's subdomains are included (`i.imgur.com` counts as `imgur.com`).
 | Tumblr | `tumblr.com` |
 | Wikipedia / Wikimedia | `wikipedia.org`, `wikimedia.org` |
 | Google user pictures | `googleusercontent.com` |
+| Erome (pictures; albums show a cover) | `erome.com` |
 | The chat sites | `cammedia.com`, `omgchat.com` |
-
-**Trusted, but only partly or not yet confirmed** (if a site refuses, you get the link):
-
-| Domains | What we saw |
-|---|---|
-| `erome.com`, `phncdn.com`, `imagefap.com` | The site's own graphics embed; posted pictures were not tested |
-| `gyazo.com`, `prnt.sc`, `prntscr.com`, `discordapp.net` | The sample links we had did not load |
-| `motherless.com`, `motherlessmedia.com`, `sex.com` | Not tested |
 
 ## Social media posts and videos
 
@@ -140,6 +131,7 @@ Links to posts and videos on the sites below show a small preview, or a card wit
 | Spotify | tracks, albums, playlists, episodes | cover | over the chat |
 | SoundCloud | tracks | cover | over the chat |
 | Dailymotion | videos | picture | **new tab** |
+| Erome | album links (`erome.com/a/…`) | cover picture | **new tab** |
 
 Short links (`t.co`, `vm.tiktok.com`, `fb.watch`), profile pages, Threads and every other site stay plain text. A private or deleted post shows the site's own "not available" message.
 
