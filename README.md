@@ -14,6 +14,8 @@ A feature-rich Tampermonkey userscript for the **Chat Site** that adds an unlimi
 
 ➡️ **[Install / Update Chat Power Tools](https://raw.githubusercontent.com/MurderCity420/Chat-Power-Tools/main/Chat-Power-Tools.user.js)** (requires Tampermonkey — see the [installation guide](docs/installation.md) first)
 
+🆕 **[What's new](CHANGELOG.md)**
+
 [![Watch the video](https://img.youtube.com/vi/dQFGSAmBrNQ/0.jpg)](https://www.youtube.com/watch?v=dQFGSAmBrNQ)
 
 ---
