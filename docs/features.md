@@ -260,7 +260,7 @@ Turned on under **Settings → Advanced → Recovery**, along with **Reconnect b
 
 ## Names and renames
 
-- **Recognise renamed people** — always on. It reads each new member's profile once (one a second) and remembers name and UID on that PC. If that UID is one you know under another name, the records are combined and they're tagged **fka** in the user list. The UID is also read before any block. **Blocks → Combine names…** joins names you know are one person.
+- **Recognise renamed people** — always on. It reads each new member's profile once (one a second) and remembers name and UID on that PC. If that UID is one you know under another name, the records are combined, and the old name is listed under **FKA Names**. The UID is also read before any block. **Blocks → Combine names…** joins names you know are one person.
 - **Former names (FKA)** — each account is kept as one record under its current name. See old names with **FKA Names** in the user menu, or the ▾ after the username on a profile page.
 - **Your own rename** — your lists, blocks, settings and logs follow you to a new username, on this PC and in Firebase. For an older rename use **Settings → Data → Import / Export → Move data from my old name**. The two are combined, never overwritten.
 
