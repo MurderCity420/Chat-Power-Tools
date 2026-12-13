@@ -33,7 +33,7 @@ Your Chat Power Tools settings — favorites, ignore/block tiers, keywords, aler
 
 This syncs **everything Tampermonkey stores** — the Chat Power Tools script itself *and* all of its saved settings.
 
-> Until you've done this, the panel header shows a **⚠ Set up settings backup** reminder (and a warning pops up after login once your stored data passes ~100 KB). Once you've finished, tick **"I've set up a cloud backup — stop reminding me"** under the **Storage usage** meter on the **Settings → Data** tab to hide it.
+> Until you've done this, the panel header shows a **⚠ Set up settings backup** reminder (and a warning pops up after login once your stored data passes ~100 KB). Once you've finished, tick **"I've set up a cloud backup — stop reminding me"** on **Settings → Data → Statistics** to hide it.
 
 ---
 
@@ -51,19 +51,11 @@ This syncs **everything Tampermonkey stores** — the Chat Power Tools script it
 2. Click **Dashboard**.
 3. Click the **Settings** tab at the top.
 
-| Tampermonkey → Dashboard → Settings |
-|:---:|
-| ![Tampermonkey settings tab](../screenshots/sync-settings-tab.png) |
-
 ---
 
 ## Step 2 — Find the Backup → Cloud section
 
 Scroll down to the **Backup** section. You'll see a **Cloud** row with buttons for each provider — **Google Drive**, **OneDrive**, **Dropbox**, and **WebDAV**.
-
-| The Backup / Cloud section |
-|:---:|
-| ![Backup cloud section](../screenshots/sync-backup-cloud.png) |
 
 > Wording and layout vary slightly between Tampermonkey versions and browsers — look for the **Backup → Cloud** area with provider buttons (Google Drive / OneDrive / Dropbox / WebDAV). If you also see a **Browser Sync** / *sync via browser storage* toggle elsewhere in Settings, leave it off — it's the wrong feature for CPT (see the warning above).
 
@@ -77,19 +69,11 @@ Scroll down to the **Backup** section. You'll see a **Cloud** row with buttons f
 2. A Google sign-in window opens. Choose your Google account.
 3. Click **Allow** to let Tampermonkey store backups in your Drive.
 
-| Google Drive authorization |
-|:---:|
-| ![Google Drive authorize](../screenshots/sync-gdrive-authorize.png) |
-
 ### Option B — OneDrive *(Outlook / Microsoft users)*
 
 1. Click the **OneDrive** button in the Cloud row.
 2. A Microsoft sign-in window opens. Choose your Microsoft account.
 3. Click **Yes / Accept** to let Tampermonkey store backups in your OneDrive.
-
-| OneDrive authorization |
-|:---:|
-| ![OneDrive authorize](../screenshots/sync-onedrive-authorize.png) |
 
 After authorizing, Tampermonkey remembers the connection.
 
@@ -100,10 +84,6 @@ After authorizing, Tampermonkey remembers the connection.
 Click **Backup to cloud** (sometimes shown as an upload ⬆️ icon next to the provider). Tampermonkey uploads your scripts and their settings to the drive.
 
 To keep it updated automatically, turn on **Automatic** backup (and set how often, if asked).
-
-| Backup to cloud + automatic toggle |
-|:---:|
-| ![Backup to cloud](../screenshots/sync-backup-now.png) |
 
 ✅ Your settings are now safely in your cloud drive.
 
@@ -117,10 +97,6 @@ On the second computer or browser:
 2. Open **Dashboard → Settings → Backup → Cloud**.
 3. Connect the **same** cloud provider (Step 3) — sign in with the **same account**.
 4. Click **Restore from cloud** (the download ⬇️ icon).
-
-| Restore from cloud |
-|:---:|
-| ![Restore from cloud](../screenshots/sync-restore-cloud.png) |
 
 Refresh the Chat Site — Chat Power Tools and all your settings appear, identical to your other device.
 
@@ -143,7 +119,7 @@ Refresh the Chat Site — Chat Power Tools and all your settings appear, identic
 | The Chat Power Tools script | Anything outside Tampermonkey |
 | All your settings (favorites, tiers, keywords, alerts, fan mail…) | Your Chat Site login/session |
 | Other userscripts you have | — |
-| The 3-day diagnostic log *(if present at backup time)* | — |
+| The diagnostic log *(if present at backup time)* | — |
 
 ---
 
@@ -156,8 +132,6 @@ Refresh the Chat Site — Chat Power Tools and all your settings appear, identic
 
 ---
 
-> **No-setup alternative:** the script can also mirror your settings through your Chat Site **profile** automatically (same account, any device) — see [Log & Sync](logs-and-sync.md). The cloud method on this page is broader: it backs up the whole script + settings and works across different accounts and browsers.
-
 > **Live multi-device sync:** for near-real-time syncing with automatic newest-wins merging, set up **[Firebase Sync](firebase-sync.md)** on the Data tab. Don't use both Firebase and cloud backup at the same time.
 
-> **One-off file transfer:** the Data tab also has **Download / Upload Settings** buttons that save or restore a `.json` file — no accounts needed. See [Data: backing up your settings](data.md).
+> **One-off file transfer:** the Data tab also has **Download / Upload Settings** buttons that save or restore an encrypted `.cpt` file — no accounts needed. See [Data: backing up your settings](data.md).

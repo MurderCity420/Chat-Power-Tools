@@ -4,6 +4,8 @@
 
 The **Automations** tab holds features that act in chat *for* you in response to what happens around you.
 
+**Stop** (the 🚫 button in the top bar) pauses them all until you click it again or reload the page.
+
 ---
 
 ## Auto rate back
@@ -102,7 +104,7 @@ A **named** rule always wins over **Default**; if several rules match the same t
 
 ## Fan mail
 
-Fan Mail used to have its own tab — it now lives here in **Automations**. It lets you save reusable Fan Mail templates and pick one from a dropdown on the site's Fan Mail compose page.
+Fan Mail is turned on under **Settings → Features**. It lets you save reusable Fan Mail templates and pick one from a dropdown on the site's Fan Mail compose page.
 
 - **Show Fan Mail template picker on the compose page** — master on/off. When OFF, the template dropdown does **not** appear on the site's Fan Mail compose page (`mail_send.php`), and the **Templates…** / **Subjects…** buttons below are hidden.
 

@@ -18,10 +18,6 @@ The script also checks for updates automatically through Tampermonkey. To update
 
 Your settings are preserved across updates.
 
-| Tampermonkey dashboard — update icon |
-|:---:|
-| ![Update in dashboard](../screenshots/update-dashboard.png) |
-
 ---
 
 ## Temporarily disable

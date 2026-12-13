@@ -18,11 +18,11 @@ Each user can be placed in one of these tiers. The **Ignored** tab manages the t
 
 On the Ignored tab, **Alerts** and **Ignored** are **cumulative** — checking **Ignored** auto-checks **Alerts**; unchecking **Alerts** clears **Ignored** (you'll get a confirmation first, since it removes them from the list entirely). **Remove** clears both.
 
-**Blocking never removes anyone from the site except one way:** the **Blocks tab → Unblock** button. Lowering someone's Alerts/Ignored tier — or any other automatic path — will **never** unblock them on the site. This is a deliberate safety guard so an accidental click or a lost local list can't wipe your server block list. See [Features → Blocking](features.md#blocking) for the full block-list safety behavior (master list beyond the 100-cap, "site is authoritative when the app is behind," and the automatic freeze on a sudden collapse).
+**Your block list is a master copy.** The site keeps only about 100 blocks (101 when we tested it): once it is full, each new block pushes the oldest one off. Chat Power Tools keeps everyone, and blocks them again when you share a room. See [The master block list](#the-master-block-list).
 
 Each row shows a **member / guest / mod / verified-model** badge and a colored left edge by tier (🟡 Alerts · 🟠 Ignored). **Click a username** to open their profile in a new tab; **hover** it to see any former usernames (renames are tracked). You can also **highlight a name and Ctrl+C** to copy it. **Click a column header** (Alerts / Ignored) to filter the list to that tier; click the active header again to show all. In chat, the **User Menu** also has an **FKA Names** item (right under Profile) that pops up the same tracked former-username list for that user.
 
-> **Blocking moderators:** the site only lets mods/models block another moderator; for everyone else it hides the Block button. When it's hidden, the in-chat **user menu** shows a red **BLOCK / UNBLOCK** (under *Temp Block*) that blocks the mod **client-side** — it stays in your **You Block** list and is re-applied at each login (it doesn't use a server slot). If you're a mod/verified model yourself, the site's own Block button is shown, so nothing extra is added. (You can also turn on **Allow Mod Blocking** on the **[Features → Blocking](features.md)** tab for the same effect via the tiers.)
+> **Blocking moderators:** the site only lets mods/models block another moderator; for everyone else it hides the Block button. When it's hidden, the in-chat **user menu** shows a red **BLOCK / UNBLOCK** (under *Temp Block*) that blocks the mod **client-side** — it stays in your **You Block** list and is re-applied at each login (it doesn't use a server slot). If you're a mod/verified model yourself, the site's own Block button is shown, so nothing extra is added. (You can also turn on **Allow Mod Blocking** on the **[Advanced → Blocking](features.md#blocking)** tab for the same effect via the tiers.)
 
 | The Ignored tab — Name / Alerts / Ignored / Remove |
 |:---:|
@@ -45,7 +45,30 @@ The **Search / filter** box next to the Ignore field narrows the list — it mat
 
 > **Tip:** click a user's name/avatar in chat and choose **IGNORE** / **FAVORITE** from the menu.
 
-> The automatic **block-list sync** and **re-block** options (Auto-sync "You Block" → Ignored, Sync now, Auto re-block accounts set to Blocked) now live on the **[Features → Blocking](features.md)** tab.
+> The automatic **block-list sync** and **re-block** options (Auto-sync "You Block" → Ignored, Sync now, Auto re-block accounts set to Blocked) now live on the **[Advanced → Blocking](features.md#blocking)** tab.
+
+---
+
+## The master block list
+
+**What goes on it**
+
+- Anyone you block, from Chat Power Tools or from the site itself (user menu, user list, profile, Blocked Users page).
+- Never guests, Temp Blocks or automatic guest blocks. Those are temporary.
+
+**What takes someone off it** (only your own unblock)
+
+- **Blocks tab → Unblock**, or **Remove** on the Ignored tab.
+- **Unblock** in the user menu or on the user list in chat.
+- **Unblock** on the site's Blocked Users page.
+
+Nothing else removes anyone: not the site's 100 limit, a guest check, a failed page load, a sync from another device or an imported settings file.
+
+**Re-blocking.** With **Keep my block list enforced** on ([Advanced → Blocking](features.md#blocking)), anyone on your list who is in your room without an active block is blocked again. If the site's list is full, that pushes another off the site; they stay on your list too. The person is told by the site that you blocked them.
+
+**Not on site.** The site no longer holds this block, either because its list was full or because you unblocked them somewhere Chat Power Tools couldn't see (a phone, another browser). They stay on your list and are blocked again when you meet. To drop them, use **Unblock**.
+
+**Limit.** If someone changes their name after dropping off the site's list, they can't be recognised.
 
 ---
 
@@ -55,31 +78,43 @@ The **Search / filter** box next to the Ignore field narrows the list — it mat
 |:---:|
 | ![Blocks tab](../screenshots/blocks-tab.png) |
 
-**You Block** (left) shows your server block list, **newest first** to match the site, with a **member / guest / mod / verified-model** badge on each entry and a clickable username (opens their profile in a new tab):
+**You Block** (left) shows your master list, newest first, with how many of them are on the site. Each entry has a **member / mod / verified-model** badge and a clickable username (opens their profile in a new tab):
 
-- **Unblock** — removes them server-side (and from your tiers).
+- **Note** — blue when you have a private note on them; hover to read it, click to add or edit.
+- **Unblock** — takes them off your list and the site.
 - **Filter** box to search.
+- The add box blocks by name. There is no limit.
+- **Recently removed** — people you unblocked, with the date and a **Block again** button.
 
 **Blocks You** (right) shows accounts that have blocked *you* (read-only; **Copy** to clipboard).
 
 Buttons:
 
-- **↻ Refresh both lists** — re-reads everything from the server.
-- **Ignore all you block / Ignore all blocks you** — bulk tier actions.
+- **Combine names…** — join two or more names you know are one person into one record.
+- **Refresh** — re-reads both lists.
+- **Sync Block List** — copies everyone on the site's block list into your master list. Mainly for the first run.
+- **Unblock all guests** — releases every guest block now.
+- **Remove N duplicate block(s)** — shown only when the site lists someone more than once. It never runs by itself.
 
-The server enforces a **100-user block cap**; older blocks get pushed off as you add new ones. To mute beyond the cap, use the **Ignored** tier instead (one-way: they can still see you).
+### "Same network as a block"
+
+The site also hides anyone on the same network as someone you blocked. The user list marks such a person **same network as a block**, with a **Show** button. You did not block that account.
+
+---
+
+## Private block notes
+
+In the site's **Block** box, leave "report this user" on **No** and type why you're blocking them (up to 150 characters). It is saved in your list and in the site's *Private Notes About This User* box, and is **not** sent as a report. With **Yes** the text is your report to the site, as before. Guests aren't kept on your list, so a note on a guest only shows on the site's page.
 
 ---
 
 ## Guest-block auto-cleanup
 
-Guests are throwaway accounts. The site only auto-releases a guest block after ~1 minute **while you stay in the room** — if you leave, the block sticks and slowly fills your 100-cap, pushing off real blocks.
+Guests are throwaway accounts. The site only releases a guest block after about a minute **while you stay in the room** — if you leave, the block sticks and takes up space on the site's block list, pushing real blocks off.
 
-The Blocks tab has a manual one-click cleanup:
+- **Unblock all guests** (Blocks tab) — sweeps your block list and unblocks every guest now.
 
-- **🧹 Remove all guest blocks now** — sweeps your block list and unblocks every guest immediately.
-
-To run that sweep **automatically** on a schedule, turn on **Auto Unblock Guest Blocks** (with its **every N min** interval) on the **[Features → Blocking](features.md)** tab. The sweep also runs once shortly after you log in, and guests are never kept in your Ignored/Blocked tiers.
+To run that sweep **on a schedule**, turn on **Auto Unblock Guest Blocks** (with its **every N min** interval) under [Advanced → Blocking](features.md#blocking). It also runs shortly after you log in, and guests are never kept on your Ignored or Blocked lists.
 
 | Manual guest cleanup button |
 |:---:|
@@ -105,4 +140,4 @@ The **Unblock** button works as normal (a one-time release). To stop temp-blocki
 
 ---
 
-**Related:** [Features → Blocking](features.md) for **Auto-block Guest Viewers** (blocks guests who watch *your* cam) and the automatic guest-unblock/sync settings. [Log & Sync](logs-and-sync.md) records every block/unblock the tool performs.
+**Related:** [Advanced → Blocking](features.md#blocking) for **Auto-block Guest Viewers** (blocks guests who watch *your* cam) and the automatic guest-unblock/sync settings. [Log & Sync](logs-and-sync.md) records every block/unblock the tool performs.

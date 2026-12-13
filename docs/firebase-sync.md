@@ -135,7 +135,7 @@ Once connected, sync is automatic:
 
 The diagnostic **log** and the **viewers** list are **local-only** — they are **not** part of the automatic sync. They were previously pushed on every tick and grew without bound in the cloud (the log alone was ~79% of Firebase storage), so they're now **manual, on-demand** only.
 
-Each of the **[Log](logs-and-sync.md)** and **Viewers** tabs has its own pair of buttons, **greyed out unless Firebase sync is on and set up**:
+Each of the **[Log](logs-and-sync.md)** and **Viewers** tabs (both under **Settings**) has its own pair of buttons, **greyed out unless Firebase sync is on and set up**:
 
 - **↑ Push Logs / ↑ Push Viewers** — send this device's entries up to Firebase (`cpt/<your-username>/logs` and `/viewers`).
 - **↓ Pull Logs / ↓ Pull Viewers** — pull entries down and merge them into your local copy, **deduped by timestamp** (logs keep the 3-day window; viewers keep ~1 month in the cloud).

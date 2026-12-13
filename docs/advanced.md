@@ -2,7 +2,7 @@
 
 [← Back to README](../README.md) · [All docs](getting-started.md)
 
-The **Advanced** tab holds ticker filters and local chat tweaks. (Feature toggles like the emoji picker, auto-rate, and guest handling live on the **[Features](features.md)** tab. Settings backup, restore, and cross-device sync moved to the **[Data](firebase-sync.md)** tab.)
+**Settings → Advanced** holds ticker filters, local chat tweaks and blocking options. (Other toggles are on **[Features](features.md)**; backup and sync are on **[Data](data.md)**.)
 
 | The Advanced tab |
 |:---:|
@@ -29,18 +29,13 @@ Hide the noisy game/economy tickers:
 - **Remove rating delay** — drop the client-side cooldown between ratings.
 - **Bypass censorship** — skip the local censored-word replacement.
 
-> **Cam templates** are now **[Floating Cam Docks](automations.md#floating-cam-docks)** on the **Automations** tab.
-
 ---
 
-## Backup & sync *(moved)*
+## Blocking
 
-Settings backup, restore, and cross-device sync now live on the **Data** tab:
+**Auto-block Guest Viewers**, **Auto Unblock Guest Blocks**, **Keep my block list enforced** and **Allow Mod Blocking** — described under [Blocking](features.md#blocking).
 
-- **Download / Upload Settings** — save or restore your whole configuration as a JSON file.
-- **Google Firebase sync** — live, automatic multi-device sync — see **[Firebase Sync](firebase-sync.md)**.
-
-For Tampermonkey's whole-script cloud backup instead, see **[Syncing your settings](syncing-settings.md)**.
+Cam layouts are **[Floating Cam Docks](features.md#floating-cam-docks)**, on **Settings → Cams**.
 
 ---
 

@@ -2,7 +2,7 @@
 
 [← Back to README](../README.md) · [All docs](getting-started.md)
 
-The **Features** tab collects the general optional enhancements. Everything about the **webcam area** — your own cam's position & height, floating cam docks, the pop-out windows, the mutual-watch dot, and the viewer/user-list controls — now lives on its own **[Cams](#cams-tab)** sub-tab (next to Features).
+**Settings → Features** collects the general optional enhancements. Everything about the **webcam area** — your own cam's position & height, floating cam docks, the pop-out windows, the mutual-watch dot, and the viewer/user-list controls — now lives on its own **[Cams](#cams-tab)** sub-tab (next to Features).
 
 | The Features tab |
 |:---:|
@@ -14,18 +14,26 @@ The **Features** tab collects the general optional enhancements. Everything abou
 
 The controls appear in this order:
 
+- **Reconnect by itself after a dropped connection** — answers "Reconnect now?" after a 5 second countdown, at most 3 times in 10 minutes. Not after a kick or a sign-in elsewhere.
+- **Recognise people who changed their name** — see [Names and renames](#names-and-renames).
+- **Re-cam after a reconnect or blip** — see [Re-cam](#re-cam).
+- **Re-cam others who crash** — see [Re-cam](#re-cam).
 - **Smart font color correction** — detects your chat background and rewrites incoming message colors that don't have enough contrast (keeps the hue; affects only your view).
-- **Smiley picker** — replaces the default smiley popup with a modern, categorized, searchable picker (works in main chat and IM windows).
-- **Input helpers** — shows a live character counter by the input; turns red as you approach the ~200-char server limit.
-- **Hide Ignored/Blocked users** — hides anyone in your Ignored or Blocked tier from the room user list.
-- **Bulk Mail Manager** — adds checkboxes and Bulk Delete / Bulk Move to the site's Mail page.
-- **Holiday color effects** — colors usernames with a holiday palette on special days. The holiday icon/tooltip stay regardless of this toggle.
-- **Fan Mail template picker** — Templates & Subjects for fan mail.
-- **Conversions** — detects measurements and money in chat and shows them in your preferred units; the two dropdowns pick the **unit system** and the **currency**.
-- **Auto-translate chat** — detects messages written in another language and replaces them inline with a translation into your language, with a **translate icon** you click to flip back to the original (it also names the original language; messages already in your language are left alone). A **Mode** setting chooses **Automatic** (translate foreign messages as they arrive) or **On click** (only foreign messages get a translate button — click it to reveal the translation, click again to go back). Pick your **target language** (a searchable list with regional variants like Portuguese (Brazil)/(Portugal), or Auto from your browser) and the **engine**: **Google** (default, no setup) or **DeepL** (uses DeepL's own free web endpoint, no key/signup — unofficial and rate-limited, best for lighter use). It works in the **main chat and in IMs** — your own IM and other people's, both the built-in windows and the pop-out IMs. It's per-reader — nothing you send is changed. Translations are cached and rate-limited, so a busy room stays smooth; if the free engine ever throttles, messages simply stay in their original language for a bit (see the **Log** tab, `Translate` module). Works fine alongside a hover-tooltip translator extension like *MouseTooltipTranslator* — this one does the inline replacement. Translated messages carry a small **translate icon (文A)** to flip back to the original.
-- **IM timestamps** — the site sends no time with IM messages, so this stamps each IM message with **your local time** as it arrives. Pick how it shows from the dropdown: **Off**, **Inline** (`name: (11:50PM) message`, in your device's time format), **Hover** (the time appears as a tooltip when you hover the message line), or **Both**. Works in the site's IM windows, your own IM, and the **pop-out IMs**. Messages already on screen when you open an IM (history) are left un-timed, since their real time isn't known.
-- **Write in another language (outbound)** — the **translate icon next to the Stop button** (top nav) opens a picker: search and select a target language (Google + DeepL languages, including regional variants like *Portuguese (Brazil)* and *Portuguese (Portugal)*). Then type in the **main chat box, any IM, or your pop-out IM** and press the **hotkey** (default **Right Alt**) to translate what you typed into that language in place — you review and send it yourself. The hotkey is rebindable from the same popup (**Change** → press a key). Uses whichever engine you selected above.
-- **Scroll Lock** — a floating jump-to-bottom arrow appears when scroll lock is on and you've scrolled up. Optional **auto-disable after N seconds** (box on the same row).
+- **Full Dark Mode** — dark theme for the site's member and pop-out pages (My Account, profiles, videos, blocked users, fan mail), which the site always shows in light mode.
+- **Smiley picker** — replaces the default smiley popup with a categorized, searchable picker (main chat and IM windows). Its **Images** tab lets you paste an image link, preview it, and insert it.
+- **Show image link previews in chat** — pasted image/gif links (direct, Reddit, Imgur, Giphy, Redgifs) show as a small thumbnail with the direct link above it. Click to view full size.
+- **Scroll Lock** — a floating jump-to-bottom arrow appears when scroll lock is on and you've scrolled up. Optional **auto-disable after N seconds** (same row).
+- **Input helpers** — a live character counter by the input; turns red as you approach the server limit.
+- **Hide Ignored/Blocked users** — hides them from the room user list.
+- **Show ticker when friend/Fav joins room** — a chat line only you see. See [Favorites](favorites.md#room-entry-ticker).
+- **Bulk Mail Manager** — checkboxes plus Bulk Delete / Bulk Move on the site's Mail page.
+- **Holiday color effects** — holiday colors on usernames on special days. The holiday icon and tooltip stay either way.
+- **Fan Mail template picker** — templates and subjects for fan mail. See [Automations → Fan mail](automations.md#fan-mail).
+- **Conversions** — shows measurements and money in chat in your preferred **units** and **currency**.
+- **Auto-translate chat** — messages in another language are replaced with a translation, with a **文A** button to flip back to the original (it names the language). **Mode** is **Automatic** or **On click**. Pick the **target language** (or Auto from your browser) and the engine: **Google** or **DeepL** (its free web endpoint, rate-limited). Works in main chat and IMs, and only changes what you see. If a free engine throttles, messages stay in the original for a while.
+- **IM timestamps** — the site sends no time with IMs, so your local time is added as each arrives: **Off**, **Inline**, **Hover** or **Both**. Older messages already on screen stay un-timed.
+
+**Write in another language** — the translate button in the top bar picks a target language. Type in main chat or any IM and press the hotkey (default **Right Alt**, rebindable there) to translate what you typed in place, then send it yourself.
 
 | Modern emoji picker |
 |:---:|
@@ -35,19 +43,29 @@ The controls appear in this order:
 
 ## Cams tab
 
-The **Cams** sub-tab (in Settings, next to Features) holds everything about the webcam area:
+**Settings → Cams** holds everything about the webcam area:
 
-- **Self Cam Position** — moves your own webcam preview, and its "My Webcam" control bar above it, **left / center / right** instead of the site's default centered spot. The control bar always stays centered directly above the preview, whichever side it's on.
-- **Self Cam Height** — tick to set the **starting height** of your own webcam preview, then enter a value from **110 to 600 px**. It's applied when you log in and re-applied when you turn your cam on/off (which otherwise resets it). You can still drag the divider to resize afterward — this only sets the size it *starts* at.
-- **Max Resolution** — overrides your webcam's capture request with a chosen resolution (**320×240** up to **3840×2160**). Takes effect on your next broadcast start — no reload needed. The **Detect** button (or just starting your cam normally) reads what your actual hardware supports and annotates the dropdown accordingly — Chrome/Edge only, this isn't reported by Firefox/Safari.
-- **Clean Audio** — independent of Max Resolution — disables the browser's voice-processing DSP (echo cancellation / noise suppression / auto gain) so music or line-in audio comes through clean instead of being treated like a phone call.
-- **Video Stats on Hover** — hover any cam (docked or popped out) to see its live resolution and frame rate in the corner. Works for your own cam and anyone else's — handy for checking whether Max Resolution above is actually taking effect, or just for eyeballing stream quality generally.
-- **Floating Cam Docks** — saved cam layouts your cams snap to; the **Templates** button (same row) opens the layout manager. See [Floating Cam Docks](#floating-cam-docks).
-- **Pop-Out Cam Window** — mirrors your floating cams into a separate, movable window. See [Pop-Out Cam Window](#pop-out-cam-window).
-- **Multi-IM** — combines your open IMs into one tabbed panel; the **Tab order** dropdown (same row) sets the tab order, and the **Style** dropdown picks a pop-out window or an in-page draggable box. See [Multi-IM](#multi-im).
-- **Watching "My Viewer" dot** — on the **My Viewers** list, shows a green dot on anyone who is watching you **and** whose cam you also have open (docked or floating) — i.e. you're watching each other. On by default.
-- **Viewer list sort** — sort your "Watching Me" viewers by **none / name / gender / cam-on**.
+### Self cam position
+
+- **Self Cam Position** — moves your own preview, and its "My Webcam" bar above it, **left / center / right**.
+- **Self Cam Height** — the **starting height** of your own preview, **110 to 600 px**. Applied at login and when your cam goes on or off; you can still drag the divider.
+- **Max Resolution** — the resolution your webcam is asked for (**320×240** to **3840×2160**), from your next broadcast. **Detect** reads what your camera supports (Chrome/Edge).
+- **Clean Audio** — turns off the browser's echo cancellation, noise suppression and auto gain, for music or line-in.
+- **Video Stats on Hover** — hover any cam to see resolution, frame rate and bitrate.
+
+### Cam windows and docks
+
+- **Floating Cam Docks** — saved layouts your cams snap to. See [Floating Cam Docks](#floating-cam-docks).
+- **Pop-Out Cam Window** — see [Pop-Out Cam Window](#pop-out-cam-window).
+- **Multi-IM** — see [Multi-IM](#multi-im).
+
+### Viewers and user list
+
+- **Watching "My Viewer" dot** — a green dot on **My Viewers** for anyone watching you whose cam you also have open.
+- **Viewer list sort** — **site default / name / gender / cam-on**.
 - **User list filter** — see below.
+
+Chat Power Tools also works around two site webcam bugs; there is nothing to turn on.
 
 ### User list filter
 
@@ -108,19 +126,42 @@ Combines your open IMs into one tabbed panel. Ticking the box adds a **💬 togg
 
 ---
 
+## Re-cam
+
+- **After a reconnect or blip** — keeps track of who you're watching and where. After a reconnect those cams reopen in the same spots. After a blip (your viewers drop while your cam is on, or your cams freeze together) a small box offers **Re-cam**. The same if you start to close the tab and then cancel, which makes the site shut your cams. Your own webcam only starts when you click.
+- **Others who crash** — if someone you're watching drops all their viewers, loses their cam or leaves, and is camming again within your wait time (60–120 seconds), their cam reopens in the same spot. Not if you closed it or changed rooms, and at most 3 times in 10 minutes per person.
+
+## Names and renames
+
+- **Recognise renamed people** — reads each new member's profile once (one a second) and remembers name and UID on that PC. If that UID is one you know under another name, the records are combined and they're tagged **fka** in the user list. The UID is also read before any block. **Blocks → Combine names…** joins names you know are one person.
+- **Former names (FKA)** — each account is kept as one record under its current name. See old names with **FKA Names** in the user menu, or the ▾ after the username on a profile page.
+- **Your own rename** — your lists, blocks, settings and logs follow you to a new username, on this PC and in Firebase. For an older rename use **Settings → Data → Import / Export → Move data from my old name**. The two are combined, never overwritten.
+
+## Card and screen share
+
+In the cam's gear → **Video**, besides your webcams the list has **Be right back card** and **Screen or window**.
+
+- The gear beside the list sets them up: a message and/or picture for the card; for a screen, Chrome's picker (monitor, window or tab), a preview and **Save**.
+- As with changing cameras, nothing changes until you press **Close**; the red X leaves things as they were. Your own preview shows what viewers get.
+- If you press Chrome's **Stop sharing**, viewers get the card, never your camera. Your microphone stays as it was.
+- To allow screen capture, the script also runs on the chat's websites (only to give the chat frame that permission).
+
+## Friends online, block notes, site changes
+
+- **Online** (Favorites tab) — lists only who is online, with their room and **Go** to join them. See [Favorites](favorites.md#the-favorites--friends-list).- **Block notes** — see [Private block notes](ignore-and-blocks.md#private-block-notes).
+- **Site-change warning** — if the site changes something Power Tools relies on, the panel says which part.
+
 ## Blocking
 
-- **Auto-block Guest Viewers** — when a guest watches your cam, block them server-side immediately, then release the block after ~60 s to free the slot. Only acts while **you are broadcasting**.
-- **Auto Unblock Guest Blocks** — scans your Blocked Users page on login and on the interval to its right (**every N min**, minimum 1; default 20) and unblocks anyone whose Type is **Guest**. Guests are throwaway accounts, so this stops dead guests from filling your 100-user block cap. *(The Blocks tab also has a manual "Remove all guest blocks now" button — see [Ignored & Blocks](ignore-and-blocks.md).)*
-- **Auto-sync "You Block" → Ignored** + **Sync now** — backs up the **members** on your server block list (guests skipped) so they can be auto-re-blocked if they fall off the cap. **Sync now** runs it immediately.
-- **Auto re-block accounts set to Blocked** — every 30 s, if someone in your **Blocked** tier enters the room while not currently blocked (the 100-cap pushed them off), they're re-blocked. Only the **Blocked** tier — never Alerts/Ignored. Account-scoped to the logged-in account.
+These are on **Settings → Advanced**.
 
-> **Block-list safety.** Your **Blocked** tier is a *master list* that outlives the site's 100-user cap, so people pushed off the server list get re-blocked automatically the next time you share a room with them. Two safeguards protect it from being wiped:
-> - **The site is authoritative when the app is behind.** If your local list has fewer people than the site, the missing users are re-imported from the site — the app never trims your list to match a shorter one.
-> - **Automatic freeze on a sudden collapse.** If your local master list looks wiped while the site still has your blocks (e.g. after browser/extension storage is cleared), the app **freezes all automatic site-side removals** (the guest sweep) for that session and re-imports the site list, so the loss can't cascade into unblocking everyone on the site. It logs a **SAFETY LOCK** line and clears on the next reload.
->
-> The **only** way the app removes someone from the *site* block list is the **Blocks tab → Unblock** button. No automatic path and no tier change ever unblocks on the site.
-- **Allow Mod Blocking** — by default the site only lets moderators/models block another moderator; for everyone else, blocking a mod silently fails on the server. Turn this on to block mods anyway. Because the server won't keep that block (it does **not** consume one of your 100 slots), it's **re-applied automatically at every login** — it shows in your console and the Blocks tab, but is session-only. *(If you're a mod or model yourself, you can block mods without this setting; it's detected automatically when you log in.)*
+- **Auto-block Guest Viewers** — when a guest watches your cam, block them server-side immediately, then release the block after ~60 s to free the slot. Only acts while **you are broadcasting**.
+- **Auto Unblock Guest Blocks** — scans your Blocked Users page on login and on the interval to its right (**every N min**, minimum 1; default 20) and unblocks anyone whose Type is **Guest**. Guests are throwaway accounts, so this stops dead guests from filling the site's block list. *(The Blocks tab also has a manual "Remove all guest blocks now" button — see [Ignored & Blocks](ignore-and-blocks.md).)*
+- **Keep my block list enforced** (on by default) — when someone on your block list is in your room and the site no longer has them blocked, they are blocked again. Turning it off only stops the re-blocking; nobody leaves your list.
+
+> **Your block list is a master copy.** It keeps everyone you block, past the site's limit. Only your own unblock removes someone. See [Ignored & Blocks](ignore-and-blocks.md#the-master-block-list).
+
+- **Allow Mod Blocking** — by default the site only lets moderators/models block another moderator; for everyone else, blocking a mod silently fails on the server. Turn this on to block mods anyway. Because the server won't keep that block (it does **not** use up one of the site's block slots), it's **re-applied automatically at every login** — it shows in your console and the Blocks tab, but is session-only. *(If you're a mod or model yourself, you can block mods without this setting; it's detected automatically when you log in.)*
 
 > The tier system (Alerts / Ignored / Blocked) is managed on the **[Ignored](ignore-and-blocks.md)** tab. The Blocked checkbox for a moderator is disabled unless you're a mod/model or have **Allow Mod Blocking** on.
 

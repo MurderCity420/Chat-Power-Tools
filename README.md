@@ -1,8 +1,8 @@
 # Chat Power Tools
 
-A feature-rich Tampermonkey userscript for the **Chat Site** that adds an unlimited ignore list, tiered blocking, keyword filtering, favorites, mention alerts, automatic guest-blocking, and much more — all stored locally, no backend required.
+A feature-rich Tampermonkey userscript for the **Chat Site** that adds an unlimited ignore list, a block list with no limit, keyword filtering, favorites, mention alerts, cam tools, translation, games, and much more. Everything is stored on your own computer; no server of ours is involved.
 
-![Power Tools panel](screenshots/panel-overview.png)
+![Power Tools panel tabs](screenshots/panel-tabs.png)
 
 ---
 
@@ -22,22 +22,22 @@ A feature-rich Tampermonkey userscript for the **Chat Site** that adds an unlimi
 
 | Feature | What it does |
 |---|---|
-| **Mention Alerts** | Visual flash + chime when your name or custom keywords appear |
-| **Favorites** | Highlight specific users so they stand out |
+| **Mention Alerts** | Highlight + chime when your name or your own keywords appear |
+| **Favorites** | Highlight people, see who is online, and get a line when they join your room |
 | **Keyword Filter** | Redact or hide unwanted words |
-| **Tiered Ignore List** | Per-user **Alerts → Ignored → Blocked** with one set of checkboxes |
-| **Unlimited Ignore List** | Ignore as many users as you want |
-| **Blocks manager** | View/manage your server block list and see who blocks you |
-| **Guest Auto-Block** | Automatically block guests that cam you |
-| **Guest-block Unblock** | Automatically unblocks guest accounts after a period of time so they don't fill your 100-block cap |
-| **Modern emoji picker** | Categorized, searchable smiley picker |
-| **Scroll Lock Management** | Larger icon when scroll lock is on and you are behind in chat. Turn off scroll lock after a period of time |
-| **Smart Fonts** | No more black font on a black background or white font on a white background |
-| **My Viewers Sort** | Change the default for how My Viewers is sorted |
-| **Input Helper** | Character counter like twitter |
-| **Holiday Effects** | Holiday icons and effects |
-| **Floating Cam Docks** | Save cam layouts; docks resize responsively, maintain aspect ratio, and never overlap |
-| **Cross-device sync** | Optionally mirrors your settings via your profile + syncs your Stars list |
+| **Ignore list** | Ignore as many users as you want |
+| **Block list with no limit** | Keeps everyone you block, past the site's limit, with private notes |
+| **Name recognition** | Spots people who changed their name and keeps one record for them |
+| **Guest blocking** | Block guests who watch your cam and release them again |
+| **Cam docks & pop-outs** | Save cam layouts, pop cams and IMs into their own windows |
+| **Re-cam** | Reopens cams after a reconnect, a blip, or when someone else crashes and returns |
+| **Card & screen share** | Show a "Be right back" card or share your screen instead of your webcam |
+| **Translation** | Translate incoming messages, or write in another language |
+| **Automations** | Auto rate-back, booms, replies, tip replies — with one Stop button |
+| **Games** | Run dice games in the room from a panel |
+| **Smart Fonts & Dark Mode** | No unreadable font colors; dark member pages |
+| **Image previews & emoji picker** | Thumbnails for image links; a searchable smiley picker |
+| **Sync** | Optional Firebase sync between your computers |
 
 
 ---
@@ -56,10 +56,12 @@ A feature-rich Tampermonkey userscript for the **Chat Site** that adds an unlimi
 - **[Filters](docs/keywords.md)** — redact or hide words
 - **[Ignored & Blocks](docs/ignore-and-blocks.md)** — the tier system, the block manager, and guest cleanup
 - **[Features](docs/features.md)** — emoji picker, smart contrast, guest blocking, and more
-- **[Automations](docs/automations.md)** — auto rate-back, auto booms, auto reply, and Fan Mail
+- **[Automations](docs/automations.md)** — auto rate-back, auto booms, auto reply, tip replies, and Fan Mail
+- **[Games](docs/games.md)** — the Fun tab
 - **[Advanced](docs/advanced.md)** — ticker filters and chat tweaks
 - **[Data](docs/data.md)** — settings backup/restore and Firebase cross-device sync
-- **[Log & Sync](docs/logs-and-sync.md)** — the diagnostic log, profile sync, and friend sync
+- **[Scans](docs/scans.md)** — re-read your Stars and block lists
+- **[Log & Sync](docs/logs-and-sync.md)** — the diagnostic log, the viewers log, and friend sync
 
 ---
 
@@ -76,4 +78,4 @@ A feature-rich Tampermonkey userscript for the **Chat Site** that adds an unlimi
 
 ## License
 
-[MIT](LICENSE) © 2026
+MIT © 2026

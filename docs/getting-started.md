@@ -2,7 +2,7 @@
 
 [← Back to README](../README.md)
 
-Once installed, Chat Power Tools adds a single control to the Chat Site: a green **🛡️ shield** icon in the chat top bar.
+Once installed, Chat Power Tools adds a few controls to the Chat Site's top bar. The main one is the **🛡️ shield**.
 
 | The shield opens the Power Tools panel |
 |:---:|
@@ -12,24 +12,37 @@ Click it to open (or close) the **Power Tools** panel.
 
 ---
 
+## The other top-bar controls
+
+| Control | What it does |
+|---|---|
+| **Cam layout dropdown** | Picks the live [floating cam dock](features.md#floating-cam-docks) layout |
+| **🚫 Stop** | Pauses all automations until you click it again or reload |
+| **Translate** | [Write in another language](features.md#user-interface) |
+| **⤢** | Opens the [pop-out cam window](features.md#pop-out-cam-window) (when ticked) |
+| **💬** | Opens [Multi-IM](features.md#multi-im) (when ticked) |
+
+---
+
 ## The panel and its tabs
 
-The panel is organized into tabs. Click a tab to switch to it; the data-backed tabs refresh automatically every time you open the panel or click the tab.
+Click a tab to switch to it; tabs refresh every time you open them. The **📖** icon on a tab opens its page here.
 
-Left to right, the tabs are: **Alerts, Favorites, Filters, Automations, Ignored, Blocks, Settings**. Settings holds **Features, Cams, Advanced, Power, Data,** and **Log** as sub-tabs (Power is hidden by default).
+Left to right, the tabs are: **Alerts, Favorites, Automations, Fun, Ignored, Blocks, Settings**. Settings holds **Filters, Features, Cams, Advanced, Data, Log** and **Viewers** as sub-tabs.
 | Tab | Purpose |
 |---|---|
 | **Alerts** | Get pinged when your name/keywords appear — [docs](alerts.md) |
-| **Favorites** | Highlight specific users — [docs](favorites.md) |
-| **Filters** | Redact or hide words — [docs](keywords.md) |
-| **Automations** | Auto rate-back, auto booms, auto reply, and Fan Mail — [docs](automations.md) |
-| **Ignored** | Per-user Alerts / Ignored / Blocked tiers — [docs](ignore-and-blocks.md) |
-| **Blocks** | Manage your server block list + guest cleanup — [docs](ignore-and-blocks.md) |
-| **Features** | Emoji picker, smart contrast, guest blocking… — [docs](features.md) |
-| **Advanced** | Ticker filters, chat tweaks — [docs](advanced.md) |
-| **Data** | Backup, restore & Firebase cross-device sync — [docs](data.md) |
-| **Log** | The diagnostic log — [docs](logs-and-sync.md) |
-| **Power** | Bypass site-enforced rate limits and muting — [docs](power.md) |
+| **Favorites** | Highlight people and see who is online — [docs](favorites.md) |
+| **Automations** | Auto rate-back, booms, replies, tip replies — [docs](automations.md) |
+| **Fun** | Room games and recent winners — [docs](games.md) |
+| **Ignored** | Per-user Alerts / Ignored settings — [docs](ignore-and-blocks.md) |
+| **Blocks** | Your block list, who blocks you, names to combine — [docs](ignore-and-blocks.md) |
+| **Settings → Filters** | Redact or hide words — [docs](keywords.md) |
+| **Settings → Features** | Re-cam, emoji picker, translation, tickers… — [docs](features.md) |
+| **Settings → Cams** | Your webcam, cam docks, pop-outs, viewers — [docs](features.md#cams-tab) |
+| **Settings → Advanced** | Ticker filters, chat tweaks, blocking options — [docs](advanced.md) |
+| **Settings → Data** | Backup, restore, scans & Firebase sync — [docs](data.md) |
+| **Settings → Log / Viewers** | What the tool did, and who watched your cam — [docs](logs-and-sync.md) |
 
 | The panel tab bar |
 |:---:|

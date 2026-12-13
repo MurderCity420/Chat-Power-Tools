@@ -2,7 +2,7 @@
 
 [← Back to README](../README.md)
 
-The **Data** tab (Settings → Data) gives you three ways to back up and restore your Chat Power Tools settings, each on its own sub-tab — **Import / Export**, **Cloud Backup**, and **Firebase** — plus a **Statistics** sub-tab (the default one) with a read-only breakdown of what's stored. Don't guess which backup method to use — here's the short version:
+The **Data** tab (Settings → Data) gives you three ways to back up and restore your Chat Power Tools settings, each on its own sub-tab — **Import / Export**, **Cloud Backup**, and **Firebase** — plus a **Statistics** sub-tab (the default one) with a read-only breakdown of what's stored, and **[Scans](scans.md)**. Don't guess which backup method to use — here's the short version:
 
 ## Which one should I use?
 
@@ -41,9 +41,9 @@ You can pair **Export/Import** (a manual safety copy) with *either* of the other
 
 The simplest option — no accounts or setup required.
 
-**Download Settings** saves a `.json` file to your computer containing every CPT setting and your entire user list (ignored, blocked, favorites, keywords, alerts, etc.).
+**Download Settings** saves an encrypted `.cpt` file to your computer containing every CPT setting and your entire user list (ignored, blocked, favorites, keywords, alerts, etc.).
 
-**Upload Settings** reads a previously downloaded `.json` file and restores it. You'll be asked to confirm before anything is overwritten.
+**Upload Settings** reads a previously downloaded `.cpt` file (or an older `.json` one) and restores it. You'll be asked to confirm before anything is overwritten.
 
 **When to use it:**
 - Moving to a new computer or browser as a one-time transfer
@@ -56,7 +56,9 @@ The simplest option — no accounts or setup required.
 
 ---
 
-## Tampermonkey Cloud backup (Google Drive / OneDrive / Dropbox)
+## Browser (Google Drive or OneDrive) backup
+
+This is Tampermonkey's **Cloud** backup; Dropbox and WebDAV work too.
 
 Tampermonkey can automatically back up its entire storage — including the Chat Power Tools script and all its settings — to a cloud drive (Google Drive, OneDrive, Dropbox, or WebDAV). Once set up, it runs on a schedule without any manual steps.
 
@@ -78,6 +80,12 @@ Tampermonkey can automatically back up its entire storage — including the Chat
 Once you've finished setup, tick **"I've set up a cloud backup — stop reminding me"** (on the **Statistics** sub-tab, under Database statistics) to hide the reminder in the panel header and stop the login pop-up.
 
 > **Login reminder:** if Chat Power Tools is storing more than ~100 KB in this browser and you haven't set up a backup (or enabled Firebase sync), a warning pops up shortly after you log in, offering **Cloud Backup (Recommended)** or **Firebase (Advanced)**. Its **Never show this again** checkbox does the same thing as the checkbox above.
+
+---
+
+## Renamed your account?
+
+**Import / Export → Move data from my old name** moves your lists, blocks, settings and logs from a name you used before. The two are combined; nothing is thrown away.
 
 ---
 

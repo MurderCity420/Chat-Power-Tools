@@ -1,8 +1,8 @@
-# Keywords
+# Filters
 
 [← Back to README](../README.md) · [All docs](getting-started.md)
 
-The **Keywords** tab filters words you don't want to see in the chat feed.
+**Settings → Filters** filters words you don't want to see in the chat feed.
 
 | The Keywords tab |
 |:---:|

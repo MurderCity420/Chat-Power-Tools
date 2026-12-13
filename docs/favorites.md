@@ -25,11 +25,12 @@ Type a username and click **Add**, or use the in-chat menu: click a user's name/
 
 The list is a fixed-height (260px) scrolling area showing everyone you've marked, with a **member / guest / mod / verified-model** badge and a colored left edge:
 
-- 🟡 **Fav Only** · 🔵 **Friend Only** · 🟢 **Friend & Fav**
+- **Online** — tick it to list only people who are online, with their room and a **Go** button to join them. Stars are read every 3 minutes, so it can lag by that much; a Favorite who isn't a Star only counts as online while in your room
+- 🟡 **Fav Only** · 🔵 **Friend Only** · **All** (someone who is both is in either filter)
 
 Click any of those labels at the top to **filter** the list to that group; click **All** to show everyone. **Click a username** to open their profile in a new tab; **hover** it to see any former usernames (renames are tracked). You can also **highlight a name and Ctrl+C** to copy it.
 
-**Friends** come from the site automatically (your star list) and can't be edited here. **Favorites** are added/removed from the in-chat user menu (or the **Add** box above). The **Remove** button appears only on rows where the person is a Favorite (Fav Only or Friend & Fav); it clears the Favorite flag only and does **not** change their Friend/star status on the site.
+**Friends** come from the site automatically (your star list) and can't be edited here. **Favorites** are added/removed from the in-chat user menu (or the **Add** box above). The **Remove** button appears only on rows where the person is a Favorite (with or without Friend status); it clears the Favorite flag only and does **not** change their Friend/star status on the site.
 
 ---
 
@@ -67,11 +68,11 @@ Each sub-tab has its own **Highlight** radio choosing who it applies to: **Both*
 
 ### Room-entry ticker
 
-In the Chat Highlight color section, below the color swatches, is **Show ticker when friend/Fav joins room**. It has no scope of its own — it follows the same **Highlight: Both / Favorites only / Friends only** radio directly below it, so "who" is answered in one place for both the highlight and the ticker.
+In **Settings → Features** is **Show ticker when friend/Fav joins room**. It has no scope of its own — it follows the **Highlight: Both / Favorites only / Friends only** radio on **Favorites → Chat Highlight**, so "who" is answered in one place for both the highlight and the ticker.
 
-When on, the moment a matching friend or favorite joins the room a small banner appears at the top-center of the screen — their name in gold (Favorite), blue (Friend), or green (Friend & Favorite) — and fades out after a few seconds. Several joins in quick succession stack; the newest few stay on screen and older ones age out.
+When on, the moment a matching friend or favorite joins the room a ticker line appears in the chat, in the same font as the rating, roll and token tickers, saying whether they are a Friend, Favorite or both. Only you see it. It is highlighted with the **Alerts** tab's highlight style and color.
 
-This only fires for someone actually **joining while you're already in the room** — it does not fire for the room's existing roster when you first log in or switch rooms (that would be a wall of banners, not a useful signal), and it never fires for your own account. A short cooldown per person also prevents a flaky connection from re-announcing the same rejoin repeatedly.
+This only fires for someone actually **joining while you're already in the room** — it does not fire for the room's existing roster when you first log in or switch rooms (that would be a wall of lines, not a useful signal), and it never fires for your own account. A short cooldown per person also prevents a flaky connection from re-announcing the same rejoin repeatedly.
 
 ### User List Highlight notes
 
