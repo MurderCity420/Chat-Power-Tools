@@ -1,6 +1,6 @@
 # What's new
 
-## December 2026 (version 0.5.66)
+## December 2026 (version 0.5.67)
 
 A big update from the September version (0.5.16).
 
@@ -15,7 +15,7 @@ A big update from the September version (0.5.16).
 - **Favorites** is now one list with an Online filter, and you get a chat line when a friend or favorite joins your room.
 
 ### Cams
-- **Automatic reconnect and re-cam** after a dropped connection or a crash.
+- **Automatic reconnect and re-cam** after a dropped connection or a crash. Changing rooms no longer sets it off.
 - **"Be right back" card** and **screen sharing** in place of your webcam.
 - Fixes for two webcam bugs on the site itself.
 
