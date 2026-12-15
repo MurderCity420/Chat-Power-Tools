@@ -45,11 +45,12 @@ Left to right, the tabs are: **Alerts, Favorites, Automations, Fun, Ignored, Blo
 | **Ignored** | Per-user Alerts / Ignored settings — [docs](ignore-and-blocks.md) |
 | **Blocks** | Your block list, who blocks you, names to combine — [docs](ignore-and-blocks.md) |
 | **Settings → Filters** | Redact or hide words — [docs](keywords.md) |
-| **Settings → Features** | Emoji picker, dark mode, translation, conversions… — [docs](features.md) |
-| **Settings → Cams** | Your webcam, cam docks, pop-outs, viewers — [docs](features.md#cams-tab) |
+| **Settings → Features** | Translation, conversions, fan mail, bulk mail… — [docs](features.md) |
+| **Settings → Interface** | Emoji picker, dark mode, scroll lock, user and viewer lists — [docs](features.md#user-interface) |
+| **Settings → Cams** | Your webcam, cam docks, pop-outs — [docs](features.md#cams-tab) |
 | **Settings → Advanced** | Ticker filters, chat tweaks, re-cam and reconnect, blocking — [docs](advanced.md) |
-| **Settings → Data** | Backup, restore, scans & Firebase sync — [docs](data.md) |
-| **Settings → Log / Viewers** | What the tool did, and who watched your cam — [docs](logs-and-sync.md) |
+| **Data** | Backup, restore, scans & Firebase sync — [docs](data.md) |
+| **Data → Log / Viewers** | What the tool did, and who watched your cam — [docs](logs-and-sync.md) |
 
 | The panel tab bar |
 |:---:|

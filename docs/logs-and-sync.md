@@ -2,7 +2,7 @@
 
 [← Back to README](../README.md) · [All docs](getting-started.md)
 
-This page covers **Settings → Log**, **Settings → Viewers**, and **friend (Stars) sync**.
+This page covers **Data → Log**, **Data → Viewers**, and **friend (Stars) sync**.
 
 ---
 
@@ -30,11 +30,11 @@ This is the first thing to grab when reporting a problem — open the tab, **Dow
 
 ## The Viewers log
 
-**Settings → Viewers** lists who watched your cam, when they started and stopped, and why. Kept 3 days, with **Refresh**, **Download .txt**, **Clear log**, and **↑ Push / ↓ Pull Viewers** when Firebase is on.
+**Data → Viewers** lists who watched your cam, when they started and stopped, and why. Kept 3 days, with **Refresh**, **Download .txt**, **Clear log**, and **↑ Push / ↓ Pull Viewers** when Firebase is on.
 
-| Settings → Viewers |
+| Data → Viewers |
 |:---:|
-| ![Settings → Viewers](../screenshots/viewers-tab.png) |
+| ![Data → Viewers](../screenshots/viewers-tab.png) |
 
 ---
 

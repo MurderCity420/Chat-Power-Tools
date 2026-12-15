@@ -24,7 +24,6 @@ Every username in these pictures is made up, and camera pictures are a test patt
 | `cam-templates.png` | features |
 | `cam-video-stats.png` | features |
 | `cams-tab.png` | features |
-| `card-settings.png` | features |
 | `combine-names.png` | ignore-and-blocks |
 | `conversions.png` | features |
 | `data-cloud.png` | data |
@@ -78,5 +77,6 @@ Every username in these pictures is made up, and camera pictures are a test patt
 | `translate-picker.png` | features |
 | `user-menu.png` | ignore-and-blocks |
 | `viewers-tab.png` | logs-and-sync |
-| `webcam-card-selected.png` | features |
-| `webcam-settings.png` | features |
+| `virtual-cam-editor.png` | virtual-cam |
+| `virtual-cam-menu.png` | virtual-cam |
+| `virtual-cam-preview.png` | virtual-cam |

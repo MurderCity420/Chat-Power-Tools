@@ -33,7 +33,7 @@ A feature-rich Tampermonkey userscript for the **Chat Site** that adds an unlimi
 | **Guest blocking** | Block guests who watch your cam and release them again |
 | **Cam docks & pop-outs** | Save cam layouts, pop cams and IMs into their own windows |
 | **Re-cam** | Reopens cams after a reconnect, a blip, or when someone else crashes and returns |
-| **Card & screen share** | Show a "Be right back" card or share your screen instead of your webcam |
+| **CPT Virtual Cam** | Widgets on your webcam picture: tips, goals, chat, polls, a "Be right back" card, your screen and more |
 | **Translation** | Translate incoming messages, or write in another language |
 | **Automations** | Auto rate-back, booms, replies, tip replies — with one Stop button |
 | **Games** | Run dice games in the room from a panel |
@@ -59,6 +59,7 @@ A feature-rich Tampermonkey userscript for the **Chat Site** that adds an unlimi
 - **[Ignored & Blocks](docs/ignore-and-blocks.md)** — the tier system, the block manager, and guest cleanup
 - **[Features](docs/features.md)** — emoji picker, smart contrast, guest blocking, and more
 - **[Automations](docs/automations.md)** — auto rate-back, auto booms, auto reply, tip replies, and Fan Mail
+- **[Virtual Cam](docs/virtual-cam.md)** — widgets on your webcam, layouts and screen share
 - **[Games](docs/games.md)** — the Fun tab
 - **[Advanced](docs/advanced.md)** — ticker filters and chat tweaks
 - **[Data](docs/data.md)** — settings backup/restore and Firebase cross-device sync

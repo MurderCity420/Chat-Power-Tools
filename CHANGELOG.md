@@ -1,5 +1,24 @@
 # What's new
 
+## December 2026 (version 0.5.95)
+
+### New: CPT Virtual Cam
+- **Widgets on your webcam picture**: tips, ratings, rolls, friends joining, room chat, your IM room, token goal, top tippers, tip menu, countdown or clock, scrolling banner, viewer count, poll, text, images, and your screen or a window.
+- **Layouts** you arrange by dragging, in **25 styles**, switched from a button by your webcam or with hotkeys.
+- **Choose whose tips, ratings and rolls show**: yours, friends and favorites too, or everyone's. People you block or ignore never appear.
+- The "Be right back" card and screen share are now layouts here.
+- [How to use it](docs/virtual-cam.md).
+
+### Cams
+- **Fixed: the site turning your webcam off after about 10 seconds**, which mostly happened with OBS.
+- **Reconnect without asking**, and your own webcam can turn back on by itself.
+- Cams you were watching now reopen without asking.
+- **Self Cam Position** works while your screen or a card is showing.
+- The cam theme button is now a menu, with a gear to edit each theme.
+
+### Settings
+- New **Interface** tab for chat and user list options, and **Data** is now its own tab.
+
 ## December 2026 (version 0.5.67)
 
 A big update from the September version (0.5.16).

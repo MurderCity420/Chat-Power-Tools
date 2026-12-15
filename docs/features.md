@@ -2,7 +2,7 @@
 
 [← Back to README](../README.md) · [All docs](getting-started.md)
 
-**Settings → Features** collects the general optional enhancements. Everything about the **webcam area** — your own cam's position & height, floating cam docks, the pop-out windows, the mutual-watch dot, and the viewer/user-list controls — now lives on its own **[Cams](#cams-tab)** sub-tab (next to Features).
+**Settings → Features** collects the general optional enhancements. **[Settings → Interface](#user-interface)** holds how the chat looks and behaves, and the [viewer and user lists](#viewers-and-user-list). Everything about the **webcam area** — your own cam's position & height, floating cam docks and the pop-out windows — is on **[Cams](#cams-tab)**.
 
 | The Features tab |
 |:---:|
@@ -12,21 +12,23 @@
 
 ## User interface
 
-The controls appear in this order:
+**Settings → Interface**, under **Chat**, in this order:
 
 - **Smart font color correction** — detects your chat background and rewrites incoming message colors that don't have enough contrast (keeps the hue; affects only your view).
 - **Full Dark Mode** — dark theme for the site's member and pop-out pages (My Account, profiles, videos, blocked users, fan mail), which the site always shows in light mode.
 - **Smiley picker** — replaces the default smiley popup with a categorized, searchable picker (main chat and IM windows). Its **Images** tab lets you paste an image link, preview it, and insert it.
-- **Show media previews in chat** — picture links from [trusted sites](#image-links-and-trusted-sites) and [social media links](#social-media-posts-and-videos) show a small preview with the link above it.
-- **Scroll Lock** — a floating jump-to-bottom arrow appears when scroll lock is on and you've scrolled up. Optional **auto-disable after N seconds** (same row).
 - **Input helpers** — a live character counter by the input; turns red as you approach the server limit.
-- **Hide Ignored/Blocked users** — hides them from the room user list.
+- **IM timestamps** — the site sends no time with IMs, so your local time is added as each arrives: **Off**, **Inline**, **Hover** or **Both**. Older messages already on screen stay un-timed.
+- **Scroll Lock** — a floating jump-to-bottom arrow appears when scroll lock is on and you've scrolled up. Optional **auto-disable after N seconds** (same row).
+
+**Settings → Features**:
+
+- **Show media previews in chat** — picture links from [trusted sites](#image-links-and-trusted-sites) and [social media links](#social-media-posts-and-videos) show a small preview with the link above it.
 - **Bulk Mail Manager** — checkboxes plus Bulk Delete / Bulk Move on the site's Mail page.
 - **Holiday color effects** — holiday colors on usernames on special days. The holiday icon and tooltip stay either way.
 - **Fan Mail template picker** — templates and subjects for fan mail. See [Automations → Fan mail](automations.md#fan-mail).
 - **Conversions** — shows measurements and money in chat in your preferred **units** and **currency**.
 - **Auto-translate chat** — messages in another language are replaced with a translation, with a **文A** button to flip back to the original (it names the language). **Mode** is **Automatic** or **On click**. Pick the **target language** (or Auto from your browser) and the engine: **Google** or **DeepL** (its free web endpoint, rate-limited). Works in main chat and IMs, and only changes what you see. If a free engine throttles, messages stay in the original for a while.
-- **IM timestamps** — the site sends no time with IMs, so your local time is added as each arrives: **Off**, **Inline**, **Hover** or **Both**. Older messages already on screen stay un-timed.
 
 **Write in another language** — the translate button in the top bar picks a target language. Type in main chat or any IM and press the hotkey (default **Right Alt**, rebindable there) to translate what you typed in place, then send it yourself.
 
@@ -137,6 +139,23 @@ Short links (`t.co`, `vm.tiktok.com`, `fb.watch`), profile pages, Threads and ev
 
 **Privacy:** showing a preview picture tells that site your IP address, the same as for pictures. A card contacts nothing until you click it. The player loads only when you click.
 
+## Viewers and user list
+
+**Settings → Interface**, under **Viewers & user list**:
+
+- **User list filter** — see below.
+- **Hide Ignored/Blocked users** — hides them from the room user list.
+- **Watching "My Viewer" dot** — a green dot on **My Viewers** for anyone watching you whose cam you also have open.
+- **Viewer list sort** — **site default / name / gender / cam-on**.
+
+### User list filter
+
+The room user list has a row of gender filter buttons at the top — **Female, Male, Trans, Couple, Group**. Clicking one shows/hides that gender.
+
+**Default gender filter** lets you decide which of those are shown when you first log in. Tick a gender to **show** it by default; untick it to **hide** it. All five are ticked (shown) by default.
+
+> This is applied **once at login** — it sets the site's filter buttons to your preferred starting state. You can still click the site's buttons freely afterward; the script won't override your choices during a session.
+
 ## Cams tab
 
 **Settings → Cams** holds everything about the webcam area:
@@ -159,21 +178,7 @@ Short links (`t.co`, `vm.tiktok.com`, `fb.watch`), profile pages, Threads and ev
 - **Pop-Out Cam Window** — see [Pop-Out Cam Window](#pop-out-cam-window).
 - **Multi-IM** — see [Multi-IM](#multi-im).
 
-### Viewers and user list
-
-- **Watching "My Viewer" dot** — a green dot on **My Viewers** for anyone watching you whose cam you also have open.
-- **Viewer list sort** — **site default / name / gender / cam-on**.
-- **User list filter** — see below.
-
-Chat Power Tools also works around two site webcam bugs; there is nothing to turn on.
-
-### User list filter
-
-The room user list has a row of gender filter buttons at the top — **Female, Male, Trans, Couple, Group**. Clicking one shows/hides that gender.
-
-**Default gender filter** lets you decide which of those are shown when you first log in. Tick a gender to **show** it by default; untick it to **hide** it. All five are ticked (shown) by default.
-
-> This is applied **once at login** — it sets the site's filter buttons to your preferred starting state. You can still click the site's buttons freely afterward; the script won't override your choices during a session.
+Chat Power Tools also works around site webcam bugs, including the site turning off a webcam that connects in under a second (mostly OBS) about 10 seconds later. There is nothing to turn on.
 
 ---
 
@@ -182,7 +187,7 @@ The room user list has a row of gender filter buttons at the top — **Female, M
 Turn saved layouts into **docks** your cams snap to, then drag cams between docks — including the 4 Cam Panel slots — instead of positioning each one by hand.
 
 - **Floating Cam Docks** — master on/off. The **Templates** button (on the same row) opens the layout manager; the login **Default** dropdown lives inside that window (to the right of **+ Add** / **Save**) and sets which layout is active **at login** without changing the live layout.
-- The **live** layout is chosen from the dropdown next to the shield icon in the top bar. Switching it **rearranges the cams already open**; **(None)** stops positioning without deleting any layouts.
+- The **live** layout is chosen from the cam theme button next to the shield icon in the top bar. Switching it **rearranges the cams already open**; **(None)** stops positioning without deleting any layouts.
 - New cams drop into the **lowest-numbered free dock**. Close a cam and its dock frees up; if every dock is full, extra cams open wherever the site puts them.
 
 **Dragging cams between docks** — with a layout live, every filled position is a dock. Dock outlines appear while you drag and the one your cam's centre is over **glows**:
@@ -192,9 +197,11 @@ Turn saved layouts into **docks** your cams snap to, then drag cams between dock
 
 **Resizing** — resizing the window (or the camsDivider) repositions/resizes docks proportionally; no dock shrinks below **198 × 148 px** and docks never overlap.
 
+**Top bar** — the screen-with-people button lists **(None)** and your themes. Picking one rearranges the open cams. The **gear** beside a theme opens it in the Template Maker and saves it without switching to it. **Add new theme** opens the Template Maker with a dock for every floating cam you have open, then asks for a name.
+
 **Templates** — the manager has **+ Add**, **Save**, per-row **up/down / Edit / delete**, and **Copy current cam positions** (captures your open floating cams). Up to **12 docks**, each with Top/Left/Height/Width (px); overlapping docks block **Save** until separated.
 
-**Example:** pick **4 Cams (2x2 Medium)** from the dropdown in the top bar, then open cams; each takes the next free dock. The pictures here use a test pattern.
+**Example:** pick **4 Cams (2x2 Medium)** from the cam theme button in the top bar, then open cams; each takes the next free dock. The pictures here use a test pattern.
 
 | A cam open with a layout selected |
 |:---:|
@@ -253,33 +260,22 @@ Combines your open IMs into one tabbed panel. Ticking the box adds a **💬 togg
 
 ## Re-cam
 
-Turned on under **Settings → Advanced → Recovery**, along with **Reconnect by itself after a dropped connection** (answers "Reconnect now?" after a 5 second countdown, at most 3 times in 10 minutes; not after a kick or a sign-in elsewhere).
+Turned on under **Settings → Advanced → Recovery**, along with **Reconnect by itself after a dropped connection** (answers "Reconnect now?" after a 5 second countdown in a dialog where you can cancel, at most 3 times in 10 minutes; not after a kick or a sign-in elsewhere). Tick **Reconnect without asking** to show only the countdown, with no buttons.
 
-- **After a reconnect or blip** — keeps track of who you're watching and where. After a reconnect those cams reopen in the same spots. After a blip (your viewers drop while your cam is on, or your cams freeze together) a small box offers **Re-cam**. The same if you start to close the tab and then cancel, which makes the site shut your cams. Your own webcam only starts when you click.
+- **After a reconnect or blip** — keeps track of who you're watching and where. After a reconnect those cams reopen in the same spots. The same after a blip (your viewers drop while your cam is on, or your cams freeze together), and if you start to close the tab and then cancel, which makes the site shut your cams. Tick **Turn my webcam back on too** to have your own webcam start by itself in all three cases; unticked, a box asks you first.
 - **Others who crash** — if someone you're watching drops all their viewers, loses their cam or leaves, and is camming again within your wait time (60–120 seconds), their cam reopens in the same spot. Not if you closed it or changed rooms, and at most 3 times in 10 minutes per person.
 
 ## Names and renames
 
 - **Recognise renamed people** — always on. It reads each new member's profile once (one a second) and remembers name and UID on that PC. If that UID is one you know under another name, the records are combined, and the old name is listed under **FKA Names**. The UID is also read before any block. **Blocks → Combine names…** joins names you know are one person.
 - **Former names (FKA)** — each account is kept as one record under its current name. See old names with **FKA Names** in the user menu, or the ▾ after the username on a profile page.
-- **Your own rename** — your lists, blocks, settings and logs follow you to a new username, on this PC and in Firebase. For an older rename use **Settings → Data → Import / Export → Move data from my old name**. The two are combined, never overwritten.
+- **Your own rename** — your lists, blocks, settings and logs follow you to a new username, on this PC and in Firebase. For an older rename use **Data → Import / Export → Move data from my old name**. The two are combined, never overwritten.
 
 ## Card and screen share
 
-In the cam's gear → **Video**, besides your webcams the list has **Be right back card** and **Screen or window**.
+The "Be right back" card and screen sharing are part of the **[CPT Virtual Cam](virtual-cam.md)**, along with widgets on your webcam picture.
 
-- The gear beside the list sets them up: a message and/or picture for the card; for a screen, Chrome's picker (monitor, window or tab), a preview and **Save**.
-- As with changing cameras, nothing changes until you press **Close**; the red X leaves things as they were. Your own preview shows what viewers get.
-- If you press Chrome's **Stop sharing**, viewers get the card, never your camera. Your microphone stays as it was.
-- To allow screen capture, the script also runs on the chat's websites (only to give the chat frame that permission).
-
-| Webcam Settings | Card chosen: click ⚙ |
-|:---:|:---:|
-| ![Webcam Settings](../screenshots/webcam-settings.png) | ![Card chosen: click ⚙](../screenshots/webcam-card-selected.png) |
-
-| Setting up the card |
-|:---:|
-| ![Setting up the card](../screenshots/card-settings.png) |
+---
 
 ## Friends online, block notes, site changes
 

@@ -2,7 +2,7 @@
 
 [← Back to README](../README.md) · [All docs](getting-started.md)
 
-**Settings → Data → Scans** re-reads lists from the site when you don't want to wait for the automatic run.
+**Data → Scans** re-reads lists from the site when you don't want to wait for the automatic run.
 
 | Button | What it reads | Also runs by itself |
 |---|---|---|
@@ -12,6 +12,6 @@
 
 A rescan never removes anyone from your block list; see [The master block list](ignore-and-blocks.md#the-master-block-list).
 
-| Settings → Data → Scans |
+| Data → Scans |
 |:---:|
-| ![Settings → Data → Scans](../screenshots/data-scans.png) |
+| ![Data → Scans](../screenshots/data-scans.png) |
