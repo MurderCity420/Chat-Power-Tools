@@ -1,13 +1,25 @@
 # What's new
 
-## December 2026 (version 0.5.95)
+## December 2026 (version 0.5.110)
 
 ### New: CPT Virtual Cam
 - **Widgets on your webcam picture**: tips, ratings, rolls, friends joining, room chat, your IM room, token goal, top tippers, tip menu, countdown or clock, scrolling banner, viewer count, poll, text, images, and your screen or a window.
 - **Layouts** you arrange by dragging, in **25 styles**, switched from a button by your webcam or with hotkeys.
 - **Choose whose tips, ratings and rolls show**: yours, friends and favorites too, or everyone's. People you block or ignore never appear.
 - The "Be right back" card and screen share are now layouts here.
+- **Short, wide widgets**: the tip, rating, friend, roll, King Bid and song widgets can show their text in 2 rows or 1, with a dash, colon or dot between.
 - [How to use it](docs/virtual-cam.md).
+
+### Special moments on your cam
+- **Tip rain**: gold coins fall after a tip of 1000 tokens or more, and green dollars after 500, with the sender's name.
+- **King Bid** widget: a crown drops on their avatar, a king's for men, a queen's for women, both for couples and groups, and purple for TS.
+- **Boom** on rolls and slots: a roll of 0, 69 or 100, or three of a kind, pops the {boom} smiley. You can add your own Auto-Booms numbers.
+- **Trivia** widget for the Trivia Chatters room: the question, then who solved it and the answer.
+- **Token goal** can follow the goal you set on the site (models).
+- **Friend pop-up** has a tick box to show or hide Friend / Favorite.
+
+### Now playing
+- Shows the song you are playing, with the album art, from **YouTube Music, YouTube, Spotify, Amazon Music, Apple Music, SoundCloud, Deezer, Pandora and Bandcamp** open in the same browser. The script now also runs on those sites, only to note the song.
 
 ### Cams
 - **Fixed: the site turning your webcam off after about 10 seconds**, which mostly happened with OBS.

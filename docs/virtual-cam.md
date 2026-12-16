@@ -68,13 +68,17 @@ Changes to the layout that is on your cam reach viewers as you make them.
 |---|---|
 | **Camera** | Your webcam: shape, crop, zoom and mirror |
 | **Countdown / clock** | A countdown, your time on cam, or the clock |
-| **Friend joins** | A friend or favorite entering your room |
+| **Friend joins** | A friend or favorite entering your room. A tick box chooses whether the card says Friend or Favorite |
 | **Image** | A picture of your own |
 | **Latest rating** | The latest rating |
 | **Latest tip** | The latest tip |
 | **My IM room** | Messages in your own IM room |
+| **Now playing** | The song you are playing: art, title and artist. See [Now playing](#now-playing) |
+| **Trivia** | In the Trivia Chatters room: the bot's question, then who solved it and the answer. See [Trivia](#trivia) |
+| **King Bid** | Shows who sent a King Bid, at any amount. A bid you send shows who you are king of. Works like the tip widget, including **Show** |
+| **Tip rain** | Gold coins fall over the cam after a tip of 1000 tokens or more, green dollars after 500 or more. See [Tip rain](#tip-rain) |
 | **Poll** | A question with up to 4 choices. Viewers vote by typing the number in chat |
-| **Roll / slots** | The latest roll or spin |
+| **Roll / slots** | The latest roll or spin, with a Boom when it earns one. See [Boom](#boom) |
 | **Room chat** | The room's messages |
 | **Screen or window** | A monitor, window or browser tab |
 | **Scrolling banner** | Your own words moving across |
@@ -94,6 +98,10 @@ Changes to the layout that is on your cam reach viewers as you make them.
 
 The last two need a time limit in **Seconds**. Other people's that would wait more than 30 seconds are skipped.
 
+### Short, wide widgets
+
+The tip, rating, friend joins, roll / slots, King Bid and Now playing widgets normally show three lines: a small heading, the name, and the detail. For a short, wide box, set **Rows** to **2 rows** or **1 row**. The lines then run together with a **Dash**, **Colon** or **Dot** between them (chosen under **Between**), for example "LATEST TIP - anthony - 250 tokens". The words are sized from the height of the box, so they stay readable, and they shrink only if they do not fit across. Your style's frame, colors and font still apply.
+
 ### Timing
 
 **Seconds** is how long a widget stays up. **0** means always. A text box or image can also appear **on** a tip or rating you receive, your roll, or a friend joining. If notification widgets overlap, they take turns.
@@ -101,6 +109,44 @@ The last two need a time limit in **Seconds**. Other people's that would wait mo
 ### Token goal and top tippers
 
 These read **your own token page**, so they count today's tips even if the page was closed for a while. Tokens you buy are not counted. "Today" is your computer's day. **Restart at 0** starts the goal over.
+
+Models can also set **Count** to **My goal on the site**. The Token goal then follows the goal you set on the site itself: its amount, how far along it is, and your words from the site as the "At goal" line (unless you type your own). It shows once the site next updates the goal, and says "Waiting for your site goal" until then. Only models can set a goal on the site; for everyone else CPT counts the tokens as before.
+
+---
+
+## Boom
+
+A roll of **0, 69 or 100**, or **three of the same icon** on the slots, goes **boom**: the site's {boom} smiley pops onto the corner of the Roll / slots card with a burst of sparks. In the widget's options, **Boom effect** (on to start with) turns it on or off.
+
+**Include my Auto-Booms** adds your own numbers and slot icons from the Auto-booms settings, so a roll of your personal boom number goes boom too. The smiley is the first one in the message you set for that number or icon (a message of "lucky {fire} seven" pops {fire}). With none in the message, or none set for 0, 69, 100 or the icon, it is the {boom}.
+
+## Tip rain
+
+A big tip makes it rain over the cam, the way it does in the room: 500 to 999 tokens rains dollars and 1000 or more rains gold. It does not matter whether the tip is a King Bid. Add the **Tip rain** widget and set two amounts: **Gold coins from** (1000 tokens to start) and **Green dollars from** (500). A tip at or over the gold amount rains gold; one at or over the dollar amount, but under the gold amount, rains dollars. Set an amount to 0 to turn that rain off.
+
+- **Seconds** is how long it rains (8 to start). Pieces already falling finish their fall.
+- **Show** works as it does for the tip widget: just your own tips (the default), Friends & Favs, or everyone's. A tip you send never rains on your own cam unless you pick Everyone's.
+- With **Show their name** ticked (the default), the sender's name pops in over the rain, floats, and fades out with it. The widget covers the whole picture to start with. Make its box smaller to rain on only part of the cam.
+- In the editor the preview shows gold, then dollars, over and over.
+
+## King Bid
+
+The **King Bid** widget shows who sent a King Bid, and a crown drops onto their avatar and glints while it is up: a king's crown for men, a queen's for women, a king and queen together for couples and groups, and a king's crown with purple instead of red for TS. A bid you send shows "King of <name>". The editor preview cycles through the crowns.
+
+## Trivia
+
+In the **Trivia Chatters** room the bot (Braincircus) asks a question every so often. The **Trivia** widget shows the question with its category, and when someone solves it, who it was, how fast, and the answer. If nobody does, it shows "Nobody got it" and the answer. When you are the one who solved it, it also shows your score for today. **Seconds** is how long who solved it stays up (0 keeps it until the next question). A question stays up for two minutes. The widget only shows anything in the Trivia room, and a winner you have blocked or ignored shows as "Someone".
+
+## Now playing
+
+Play music **in the same browser** as chat, and the song appears on your cam. There is nothing to install and no account to connect.
+
+- **Players:** YouTube Music, Spotify (web player), Amazon Music, SoundCloud, Apple Music, TIDAL, Deezer, Pandora and Bandcamp. Desktop apps and other browsers are not seen.
+- **Regular YouTube** is left out unless you tick **Include regular YouTube**. With it ticked, any video you watch can show on your cam.
+- The widget hides when you pause or close the music tab. With several players going, the one you started last wins.
+- **Seconds** = 0 keeps it up while a song plays. A number shows it for that long at each new song.
+
+Because of this, your script manager shows Chat Power Tools as running on those music sites. There it only notes the song playing, in your browser's own storage, and only while a Now playing widget is on your cam. Nothing else of the script runs there, and that part is readable at the top of the script.
 
 ---
 
