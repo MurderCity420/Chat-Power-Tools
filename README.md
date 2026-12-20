@@ -25,6 +25,7 @@ A feature-rich Tampermonkey userscript for the **Chat Site** that adds an unlimi
 | Feature | What it does |
 |---|---|
 | **Mention Alerts** | Highlight + chime when your name or your own keywords appear |
+| **Users** | One table for favorites, Stars, Fans, ignored and blocked people, with nicknames, language and notes |
 | **Favorites** | Highlight people, see who is online, and get a line when they join your room |
 | **Keyword Filter** | Redact or hide unwanted words |
 | **Ignore list** | Ignore as many users as you want |
@@ -54,6 +55,7 @@ A feature-rich Tampermonkey userscript for the **Chat Site** that adds an unlimi
 
 ### Using each tab
 - **[Alerts](docs/alerts.md)** — mention pings and rating alerts
+- **[Users](docs/users.md)** — everyone you manage in one table, Stars and Fans, Favorites, Blocks and Viewers
 - **[Favorites](docs/favorites.md)** — highlight people you care about
 - **[Filters](docs/keywords.md)** — redact or hide words
 - **[Ignored & Blocks](docs/ignore-and-blocks.md)** — the tier system, the block manager, and guest cleanup
@@ -64,7 +66,7 @@ A feature-rich Tampermonkey userscript for the **Chat Site** that adds an unlimi
 - **[Advanced](docs/advanced.md)** — ticker filters and chat tweaks
 - **[Data](docs/data.md)** — settings backup/restore and Firebase cross-device sync
 - **[Scans](docs/scans.md)** — re-read your Stars and block lists
-- **[Log & Sync](docs/logs-and-sync.md)** — the diagnostic log, the viewers log, and friend sync
+- **[Log & Sync](docs/logs-and-sync.md)** — the diagnostic log, the viewers log, and Stars and Fans sync
 
 ---
 

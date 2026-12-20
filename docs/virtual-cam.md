@@ -52,6 +52,7 @@ In the site's **Webcam Settings**, pick **CPT Virtual Cam** in the Video list, t
 The names in the editor's picture are made up, so you can see how a layout looks before anything happens.
 
 - **Template** — pick, rename, **+ New**, **Copy**, **Delete** and **Undo**.
+- **Default: use this when my cam turns on** — tick it on one layout and that layout goes on the cam by itself each time you switch your cam on, and when you pick CPT Virtual Cam in Webcam Settings. Only one layout can be the default. If you choose **Plain camera**, the default waits until you pick a layout or reload.
 - **Style** — 25 looks, from **Minimal** (the default) and **Neon** to **Comic**, **Casino Marquee**, **Chalkboard** and **Starship Console**.
 - **Background** — a color or a picture behind everything.
 - **Layers** — what is on the layout. The top of the list is in front. Tick to show, use the arrows to reorder, and lock or delete.
@@ -97,6 +98,10 @@ Changes to the layout that is on your cam reach viewers as you make them.
 - **Everyone's** — all of them.
 
 The last two need a time limit in **Seconds**. Other people's that would wait more than 30 seconds are skipped.
+
+### Text for each line
+
+The tip, rating, friend joins, roll / slots, King Bid and Now playing widgets show three lines of text, and each line has its own settings. In **Text Options** there is a section for each line, named for what it shows (for a tip: **Title line**, **Name line**, **Amount line**; for Now playing: **Player line**, **Song line**, **Artist line**). Click a section's title to open it; only one is open at a time. Each has a **Size**, a **Color** and a **Font**. **Same as widget** and **Use style** go back to the style's own choice for that line, and **Reset all text** clears every line. Layouts made before this keep any text size, color or font they already had until you change a line.
 
 ### Short, wide widgets
 

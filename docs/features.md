@@ -30,7 +30,7 @@
 - **Conversions** — shows measurements and money in chat in your preferred **units** and **currency**.
 - **Auto-translate chat** — messages in another language are replaced with a translation, with a **文A** button to flip back to the original (it names the language). **Mode** is **Automatic** or **On click**. Pick the **target language** (or Auto from your browser) and the engine: **Google** or **DeepL** (its free web endpoint, rate-limited). Works in main chat and IMs, and only changes what you see. If a free engine throttles, messages stay in the original for a while.
 
-**Write in another language** — the translate button in the top bar picks a target language. Type in main chat or any IM and press the hotkey (default **Right Alt**, rebindable there) to translate what you typed in place, then send it yourself.
+**Write in another language** — the translate button in the top bar (just left of the Stop button) picks a target language. Type in main chat or any IM and press the hotkey (default **Right Alt**, rebindable there) to translate what you typed in place, then send it yourself.
 
 | Modern emoji picker |
 |:---:|
@@ -144,7 +144,8 @@ Short links (`t.co`, `vm.tiktok.com`, `fb.watch`), profile pages, Threads and ev
 **Settings → Interface**, under **Viewers & user list**:
 
 - **User list filter** — see below.
-- **Hide Ignored/Blocked users** — hides them from the room user list.
+- **Hide Ignored/Blocked users** — hides them from the room user list. Below it, **Display Mode** chooses what an ignored message looks like (**Invisible**, **Collapsed** or **Blurred**), and a tick box also hides their dice, slot and rating tickers. See [Ignore & Blocks](ignore-and-blocks.md#display-mode-for-hidden-content).
+- **Hiding the user list column** — a button after the gift in the top bar folds the whole user list and viewers column away, with a thin hover bar to peek at it. See [Users](users.md#hiding-the-user-list-column).
 - **Watching "My Viewer" dot** — a green dot on **My Viewers** for anyone watching you whose cam you also have open.
 - **Viewer list sort** — **site default / name / gender / cam-on**.
 
@@ -267,8 +268,8 @@ Turned on under **Settings → Advanced → Recovery**, along with **Reconnect b
 
 ## Names and renames
 
-- **Recognise renamed people** — always on. It reads each new member's profile once (one a second) and remembers name and UID on that PC. If that UID is one you know under another name, the records are combined, and the old name is listed under **FKA Names**. The UID is also read before any block. **Blocks → Combine names…** joins names you know are one person.
-- **Former names (FKA)** — each account is kept as one record under its current name. See old names with **FKA Names** in the user menu, or the ▾ after the username on a profile page.
+- **Recognise renamed people** — always on. It reads each new member's profile once (one a second) and remembers name and UID on that PC. If that UID is one you know under another name, the records are combined, and the old name is listed under **FKA Names**. The UID is also read before any block. It is read from the site's public profile page, so no login is needed, and new names that turn up on your block lists are looked up once, slowly, so they can be matched to earlier names. **Blocks → Combine names…** joins names you know are one person.
+- **Former names (FKA)** — each account is kept as one record under its current name. See old names with **FKA Names** in the user menu, or the **FKA** button, the first one in the row of buttons on a profile page.
 - **Your own rename** — your lists, blocks, settings and logs follow you to a new username, on this PC and in Firebase. For an older rename use **Data → Import / Export → Move data from my old name**. The two are combined, never overwritten.
 
 ## Card and screen share
@@ -279,7 +280,7 @@ The "Be right back" card and screen sharing are part of the **[CPT Virtual Cam](
 
 ## Friends online, block notes, site changes
 
-- **Online** (Favorites tab) — lists only who is online, with their room and **Go** to join them. See [Favorites](favorites.md#the-favorites--friends-list).- **Block notes** — see [Private block notes](ignore-and-blocks.md#private-block-notes).
+- **Online** (Users → Management) — lists only who is online, with their room, and a click on the room takes you there. See [Users](users.md#management).- **Block notes** — see [Private block notes](ignore-and-blocks.md#private-block-notes).
 - **Site-change warning** — if the site changes something Power Tools relies on, the panel says which part.
 
 ## Blocking
@@ -294,7 +295,7 @@ These are on **Settings → Advanced**.
 
 - **Allow Mod Blocking** — by default the site only lets moderators/models block another moderator; for everyone else, blocking a mod silently fails on the server. Turn this on to block mods anyway. Because the server won't keep that block (it does **not** use up one of the site's block slots), it's **re-applied automatically at every login** — it shows in your console and the Blocks tab, but is session-only. *(If you're a mod or model yourself, you can block mods without this setting; it's detected automatically when you log in.)*
 
-> The tier system (Alerts / Ignored / Blocked) is managed on the **[Ignored](ignore-and-blocks.md)** tab. The Blocked checkbox for a moderator is disabled unless you're a mod/model or have **Allow Mod Blocking** on.
+> The tier system (Alerts / Ignored / Blocked) is managed on **[Users → Management](users.md)**. The Blocked checkbox for a moderator is disabled unless you're a mod/model or have **Allow Mod Blocking** on.
 
 ---
 

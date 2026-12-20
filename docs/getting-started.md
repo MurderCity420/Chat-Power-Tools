@@ -35,22 +35,21 @@ These appear once the matching feature is on.
 
 Click a tab to switch to it; tabs refresh every time you open them. The **📖** icon on a tab opens its page here.
 
-Left to right, the tabs are: **Alerts, Favorites, Automations, Fun, Ignored, Blocks, Settings**. Settings holds **Filters, Features, Cams, Advanced, Data, Log** and **Viewers** as sub-tabs.
+Left to right, the tabs are: **Alerts, Users, Automations, Fun, Settings, Data**. **Users** holds **Management, Favorites, Blocks** and **Viewers** as sub-tabs. **Settings** holds **Filters, Features, Interface, Cams** and **Advanced**. **Data** holds **Info, Log, Scans, Import / Export, Cloud Backup** and **Firebase**.
 | Tab | Purpose |
 |---|---|
 | **Alerts** | Get pinged when your name/keywords appear — [docs](alerts.md) |
-| **Favorites** | Highlight people and see who is online — [docs](favorites.md) |
+| **Users** | Everyone you manage in one table, plus Favorites, Blocks and Viewers — [docs](users.md) |
 | **Automations** | Auto rate-back, booms, replies, tip replies — [docs](automations.md) |
 | **Fun** | Room games and recent winners — [docs](games.md) |
-| **Ignored** | Per-user Alerts / Ignored settings — [docs](ignore-and-blocks.md) |
-| **Blocks** | Your block list, who blocks you, names to combine — [docs](ignore-and-blocks.md) |
 | **Settings → Filters** | Redact or hide words — [docs](keywords.md) |
 | **Settings → Features** | Translation, conversions, fan mail, bulk mail… — [docs](features.md) |
-| **Settings → Interface** | Emoji picker, dark mode, scroll lock, user and viewer lists — [docs](features.md#user-interface) |
+| **Settings → Interface** | Emoji picker, dark mode, scroll lock, user and viewer lists, how ignored people are hidden — [docs](features.md#user-interface) |
 | **Settings → Cams** | Your webcam, cam docks, pop-outs — [docs](features.md#cams-tab) |
 | **Settings → Advanced** | Ticker filters, chat tweaks, re-cam and reconnect, blocking — [docs](advanced.md) |
 | **Data** | Backup, restore, scans & Firebase sync — [docs](data.md) |
-| **Data → Log / Viewers** | What the tool did, and who watched your cam — [docs](logs-and-sync.md) |
+| **Data → Log** | What the tool did — [docs](logs-and-sync.md) |
+| **Users → Viewers** | Who watched your cam — [docs](logs-and-sync.md#the-viewers-log) |
 
 | The panel tab bar |
 |:---:|

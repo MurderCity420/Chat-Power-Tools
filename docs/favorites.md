@@ -2,24 +2,20 @@
 
 [← Back to README](../README.md) · [All docs](getting-started.md)
 
-The **Favorites** tab highlights people you care about so they never get lost in a busy room. The highlight applies to **both Favorites and Friends** (your site star list). There are **two independent highlights**, each on its own sub-tab at the top of the Favorites tab:
+**Users → Favorites** highlights people you care about so they never get lost in a busy room. The highlight applies to **both Favorites and Stars** (your site star list). There are **two independent highlights**, shown as two sections one above the other:
 
 - **Chat Highlight** — how their **messages** look in the chat stream.
 - **User List Highlight** — how their **row** looks in the room user list.
 
-The **Add favorite** box and the **Favorites & Friends** list below the sub-tabs stay visible whichever sub-tab you're on — they manage *who* is a favorite, not how a highlight looks.
-
-| The Favorites tab |
-|:---:|
-| ![Favorites tab](../screenshots/favorites-tab.png) |
+Who is a favorite is managed on **[Users → Management](users.md)**, not here — this page only sets how a highlight looks.
 
 ---
 
 ## Adding favorites
 
-Type a username and click **Add**, or use the in-chat menu: click a user's name/avatar and choose **FAVORITE**. Remove anyone from the list with the **Remove** button. The **Search / filter** box next to Add narrows the list below — it matches current names **and** former usernames.
+On **Users → Management**, type a username, choose **as Favorite** and click **Add**, or click the ☆ in a person's **Fav** column. You can also use the in-chat menu: click a user's name/avatar and choose **FAVORITE**. Click the ★ again to remove them.
 
-**Example:** type `rileyfox`, click **Add**, and their messages and user-list row are highlighted from then on:
+**Example:** add `rileyfox` as a favorite, and their messages and user-list row are highlighted from then on:
 
 | A favorite's message in chat |
 |:---:|
@@ -31,22 +27,15 @@ Type a username and click **Add**, or use the in-chat menu: click a user's name/
 
 ---
 
-## The Favorites & Friends list
+## Favorites and Stars
 
-The list is a fixed-height (260px) scrolling area showing everyone you've marked, with a **member / guest / mod / verified-model** badge and a colored left edge:
-
-- **Online** — tick it to list only people who are online, with their room and a **Go** button to join them. Stars are read every 3 minutes, so it can lag by that much; a Favorite who isn't a Star only counts as online while in your room
-- 🟡 **Fav Only** · 🔵 **Friend Only** · **All** (someone who is both is in either filter)
-
-Click any of those labels at the top to **filter** the list to that group; click **All** to show everyone. **Click a username** to open their profile in a new tab; **hover** it to see any former usernames (renames are tracked). You can also **highlight a name and Ctrl+C** to copy it.
-
-**Friends** come from the site automatically (your star list) and can't be edited here. **Favorites** are added/removed from the in-chat user menu (or the **Add** box above). The **Remove** button appears only on rows where the person is a Favorite (with or without Friend status); it clears the Favorite flag only and does **not** change their Friend/star status on the site.
+**Stars** come from the site automatically (your Stars list) and are shown with a blue dot on [Users → Management](users.md). **Favorites** are the people you mark yourself. The highlight below applies to both, or to one of them (see [Who gets highlighted](#who-gets-highlighted)). Removing a favorite does **not** change their Star status on the site. The **Online** filter on Management lists who is online, with their room and a link to join them; Stars are read every 3 minutes, so it can lag by that much.
 
 ---
 
 ## Highlight style & color
 
-Each sub-tab (Chat Highlight and User List Highlight) has its own **Highlight style** and **Highlight color**, set independently.
+Each section (Chat Highlight and User List Highlight) has its own **Highlight style** and **Highlight color**, set independently.
 
 **Styles:**
 
@@ -72,17 +61,17 @@ For custom colours, the swatches sit in a single row; the small **+** to the rig
 
 A **Transparency** slider next to the swatches controls how see-through the fill is.
 
-| The User List Highlight sub-tab |
+| The User List Highlight section |
 |:---:|
-| ![The User List Highlight sub-tab](../screenshots/favorites-userlist-tab.png) |
+| ![The User List Highlight section](../screenshots/favorites-userlist-tab.png) |
 
 ### Who gets highlighted
 
-Each sub-tab has its own **Highlight** radio choosing who it applies to: **Both** (default), **Favorites only**, or **Friends only** — so (for example) chat can highlight everyone while the user list highlights only Favorites.
+Each section has its own **Highlight** radio choosing who it applies to: **Both** (default), **Favorites only**, or **Stars only** — so (for example) chat can highlight everyone while the user list highlights only Favorites.
 
 ### Room-entry ticker
 
-In **Settings → Advanced**, under **Ticker filters**, is **Friends Join Room** (friends and favorites). It has no scope of its own — it follows the **Highlight: Both / Favorites only / Friends only** radio on **Favorites → Chat Highlight**, so "who" is answered in one place for both the highlight and the ticker.
+In **Settings → Advanced**, under **Ticker filters**, is **Friends Join Room** (Stars and favorites). It has no scope of its own — it follows the **Highlight: Both / Favorites only / Stars only** radio on **Favorites → Chat Highlight**, so "who" is answered in one place for both the highlight and the ticker.
 
 When on, the moment a matching friend or favorite joins the room a ticker line appears in the chat, in the same font as the rating, roll and token tickers, saying **(Friend)** or **(Favorite)**. Someone who is both shows as Friend. Only you see it. It is highlighted with the **Alerts** tab's highlight style and color.
 
@@ -102,7 +91,7 @@ When you watch someone's cam, the site draws a grey "watching" overlay over thei
 
 ### Per-person override
 
-Each row in the Favorites & Friends list has a **🎨** button (in its own column). It opens an editor with **two independent sections — Chat highlight color and User list highlight color**. In each, pick **Default** (use that highlight's global colour) or **Custom color**, then add/remove up to 6 colours (1 = single, 2–6 = multi) with a Transparency slider, independent of everyone else. A coloured underline on the 🎨 button means at least one override is set.
+Each person on **Users → Management** has two small color swatches in the **Color** column (chat and user list). Clicking one opens an editor with **two independent sections — Chat highlight color and User list highlight color**. In each, pick **Default** (use that highlight's global colour) or **Custom color**, then add/remove up to 6 colours (1 = single, 2–6 = multi) with a Transparency slider, independent of everyone else. A coloured underline on the 🎨 button means at least one override is set.
 
 Changing any style or colour re-applies instantly to messages/rows already on screen.
 

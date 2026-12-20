@@ -2,21 +2,21 @@
 
 [← Back to README](../README.md) · [All docs](getting-started.md)
 
-These two tabs work together to manage who you mute and who you block. They share one idea: every user can sit in a **tier**.
+Who you mute and who you block is managed on the **[Users](users.md)** tab: **Management** for ignoring and blocking people, **Blocks** for your block list. They share one idea: every user can sit in a **tier**.
 
 ---
 
 ## The tier system
 
-Each user can be placed in one of these tiers. The **Ignored** tab manages the two app-side tiers (**Alerts** and **Ignored**); the site-level **Blocked** tier is managed on the **Blocks** tab.
+Each user can be placed in one of these tiers. The **Ignore** button on **Users → Management** sets the app-side tiers (**Alerts** and **Ignored**) and can block someone too; your block list is on **Users → Blocks**.
 
 | Tier | Effect | Includes | Managed on |
 |---|---|---|---|
-| **Alerts** | Suppresses notifications from them only | — | Ignored tab |
-| **Ignored** | Hides all their messages | + Alerts | Ignored tab |
-| **Blocked** | Server-side block (they can't see you, you can't see them) | + Ignored + Alerts | Blocks tab |
+| **Alerts** | Suppresses notifications from them only | — | Users → Management |
+| **Ignored** | Hides all their messages | + Alerts | Users → Management |
+| **Blocked** | Server-side block (they can't see you, you can't see them) | + Ignored + Alerts | Users → Management / Blocks |
 
-On the Ignored tab, **Alerts** and **Ignored** are **cumulative** — checking **Ignored** auto-checks **Alerts**; unchecking **Alerts** clears **Ignored** (you'll get a confirmation first, since it removes them from the list entirely). **Remove** clears both.
+In the Ignore / Block pop-up, **Chat** (Ignored) includes **Alerts**: choosing **Chat** also switches **Alerts** on, and **Alerts** can't be switched off while **Chat** is on. **Tickers** and **User list** are separate options, and **Temp block** and **Full block** are in the same pop-up. **Remove from all lists** (in a person's settings) clears everything.
 
 **Your block list is a master copy.** The site keeps only about 100 blocks (101 when we tested it): once it is full, each new block pushes the oldest one off. Chat Power Tools keeps everyone, and blocks them again when you share a room. See [The master block list](#the-master-block-list).
 
@@ -24,24 +24,20 @@ Each row shows a **member / guest / mod / verified-model** badge and a colored l
 
 > **Blocking moderators:** the site only lets mods/models block another moderator; for everyone else it hides the Block button. When it's hidden, the in-chat **user menu** shows a red **BLOCK / UNBLOCK** (under *Temp Block*) that blocks the mod **client-side** — it stays in your **You Block** list and is re-applied at each login (it doesn't use a server slot). If you're a mod/verified model yourself, the site's own Block button is shown, so nothing extra is added. (You can also turn on **Allow Mod Blocking** on the **[Advanced → Blocking](features.md#blocking)** tab for the same effect via the tiers.)
 
-| The Ignored tab — Name / Alerts / Ignored / Remove |
-|:---:|
-| ![Ignored tab tier table](../screenshots/ignored-tab.png) |
-
 ### Display mode for hidden content
 
-Choose what an ignored message looks like:
+Choose what an ignored message looks like, in **Settings → Interface** under **Hide Ignored/Blocked users → Display Mode**:
 
 - **Invisible** — gone entirely
 - **Collapsed** — a clickable placeholder you can expand
 - **Blurred** — blurred until you hover
 
-Other options on the Ignored tab:
+Other options in the same place:
 
 - **Hide dice/slot/rating tickers from ignored users**
 - **Remove ignored & blocked users from the user list completely**
 
-The **Search / filter** box next to the Ignore field narrows the list — it matches current names **and** former usernames (as do the filter boxes on the Blocks tab).
+The **Search** box on **Users → Management** matches names, nicknames and notes, and the filter boxes on the Blocks tab match current names **and** former usernames.
 
 > **Tip:** click a user's name/avatar in chat and choose **IGNORE** / **FAVORITE** from the menu.
 
@@ -68,7 +64,7 @@ The same ignored message in two of the modes (**Invisible** removes the line com
 
 **What takes someone off it** (only your own unblock)
 
-- **Blocks tab → Unblock**, or **Remove** on the Ignored tab.
+- **Users → Blocks → Unblock**, or unchecking **Full block** in the Ignore / Block pop-up on Management.
 - **Unblock** in the user menu or on the user list in chat.
 - **Unblock** on the site's Blocked Users page.
 
@@ -83,6 +79,8 @@ Nothing else removes anyone: not the site's 100 limit, a guest check, a failed p
 ---
 
 ## The Blocks tab
+
+Found under **Users → Blocks**. It refreshes when you change something on **Users → Management**.
 
 | The Blocks tab |
 |:---:|

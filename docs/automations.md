@@ -4,7 +4,7 @@
 
 The **Automations** tab holds features that act in chat *for* you in response to what happens around you.
 
-**Stop** (the 🚫 button in the top bar) pauses them all until you click it again or reload the page.
+**Stop** (the 🚫 button in the top bar, just right of the translate button) pauses them all until you click it again or reload the page.
 
 ---
 
@@ -167,6 +167,7 @@ When ON, two buttons appear:
 ### How it's used
 
 With the feature enabled, open a user's profile → **Fan Mail** on the site. A **"— Choose a Fan Mail template —" dropdown** appears next to the Tokens field on the compose page. Picking a template fills in the subject, tokens, and message for you to review and send.
+
 
 ---
 

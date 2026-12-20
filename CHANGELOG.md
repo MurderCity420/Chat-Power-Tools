@@ -1,5 +1,32 @@
 # What's new
 
+## December 2026 (version 0.6.39)
+
+### New: the Users tab
+- **One table for everyone you manage**: favorites, Stars, Fans, ignored and blocked people, with their room, colors, **nicknames**, **language** and **notes**. Search by name, nickname or note, and filter by Online, Stars, Fans, Favorites, Ignored or Blocked.
+- **One Ignore / Block pop-up** per person: Alerts, Tickers, Chat, User list, Temp block and Full block.
+- **Fans** are now read from the site the same way as Stars, with a **Fans filter** and a green dot. Notes follow the site: a block note for blocked people, a Star note, a Fan note, or both for someone who is both. They are saved on the site's own note boxes too.
+- The Users tab holds **Management, Favorites, Blocks** and **Viewers**. The old Ignored tab is gone; its **Display Mode** is now in Settings → Interface. Favorites shows the chat and user list highlight one above the other.
+- [How to use it](docs/users.md).
+
+### Hide the user list column
+- A button after the gift in the top bar folds the user list and viewers column away. The chat column takes the space.
+- A thin bar on the right edge opens it again while you hover over it. **Viewers: N** shows next to **Users: N** while it is folded.
+
+### Names
+- **Former names** (FKA): the FKA button on a profile is now the first button in the row, so the site's buttons stay where you expect them.
+- New names on your block lists are looked up once, from the site's public profile page, so they can be matched to people you knew under an earlier name.
+
+### Top bar and settings
+- The translate button now sits to the left of the Stop button.
+- **Data → Info**: the CPU lines read "CPU, % of single core".
+
+### Virtual cam
+- **Text settings per line** for card widgets: size, color and font for each line.
+- A **Default layout** tick box, and a smoother Circuit Board entrance.
+- **Fixed: CPU climbing** each time the virtual cam was switched off and on.
+- **Re-cam** now waits 2.5 seconds before switching your webcam back on after a reconnect or restart.
+
 ## December 2026 (version 0.5.110)
 
 ### New: CPT Virtual Cam

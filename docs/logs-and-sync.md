@@ -2,7 +2,7 @@
 
 [← Back to README](../README.md) · [All docs](getting-started.md)
 
-This page covers **Data → Log**, **Data → Viewers**, and **friend (Stars) sync**.
+This page covers **Data → Log**, **Users → Viewers**, and **Stars and Fans sync**.
 
 ---
 
@@ -18,7 +18,7 @@ The **Log** tab records what Chat Power Tools *does* — syncs, blocks, unblocks
 - **Levels:** every entry is tagged with a severity — **DEBUG** (verbose traces), **INFO** (normal actions), **WARN** (recoverable/skipped), **ERROR** (a failed operation), **CRITICAL** (data-safety events like the block-list safety freeze). Errors and criticals are also mirrored to the browser console as `console.warn`/`console.error`.
 - **Show level:** the **Show level** dropdown (next to *Keep logs for*) filters the view to a minimum severity — **All / Info & up / Warnings & up / Errors & up / Critical only**. This only changes what's *shown*: **every entry is still recorded and kept**, so you can switch back to *All* at any time. Your choice is remembered per device.
 - **Retention:** choose **1 (default) / 2 / 3 / 5 / 7 days** from the dropdown — older lines auto-prune. Shortening it prunes immediately instead of waiting for the next log entry.
-- **Modules:** `Init`, `Blocks`, `Guests`, `Ignored`, `Favorites`, `Sync`, `Data`, `Firebase`, `Profile`, `Friends`, `Cam`, `Rate`, `Members`, `Scrape`, `Translate` and a few others. The **Log Type** dropdown groups them: **All / Blocks / Cams / Chat / Automation / Sync & Data / System**.
+- **Modules:** `Init`, `Blocks`, `Guests`, `Ignored`, `Favorites`, `Sync`, `Data`, `Firebase`, `Profile`, `Friends`, `Fans`, `Cam`, `Rate`, `Members`, `Scrape`, `Translate` and a few others. The **Log Type** dropdown groups them: **All / Blocks / Cams / Chat / Automation / Sync & Data / System**.
 - **Controls:** Retention dropdown, Show-level dropdown, Filter, **Refresh**, **Download .txt**, **Clear log**.
 - **↑ Push Logs / ↓ Pull Logs** *(greyed out unless [Firebase Sync](firebase-sync.md) is on and set up)* — send your log to Firebase, or pull another device's entries down and merge them (deduped by timestamp, kept within your retention window).
 
@@ -30,17 +30,17 @@ This is the first thing to grab when reporting a problem — open the tab, **Dow
 
 ## The Viewers log
 
-**Data → Viewers** lists who watched your cam, when they started and stopped, and why. Kept 3 days, with **Refresh**, **Download .txt**, **Clear log**, and **↑ Push / ↓ Pull Viewers** when Firebase is on.
+**Users → Viewers** lists who watched your cam, when they started and stopped, and why. Kept 3 days, with **Refresh**, **Download .txt**, **Clear log**, and **↑ Push / ↓ Pull Viewers** when Firebase is on.
 
-| Data → Viewers |
+| Users → Viewers |
 |:---:|
-| ![Data → Viewers](../screenshots/viewers-tab.png) |
+| ![Users → Viewers](../screenshots/viewers-tab.png) |
 
 ---
 
-## Friend (Stars) sync
+## Stars and Fans sync
 
-Reads your site **Stars** list and mirrors it into the tool, so your starred users are recognized as friends. Runs on login (throttled to roughly twice a day) and walks all pages of your Stars list. UID lookups during the scan also power automatic **username-rename detection** for members.
+Reads your site **Stars** list and **Fans** list and mirrors them into the tool, so your starred users and fans show on [Users → Management](users.md) (blue dot for a Star, green dot for a Fan). Runs on login (throttled to roughly twice a day) and walks all pages of both lists. UID lookups during the scan also power automatic **username-rename detection** for members.
 
 ---
 

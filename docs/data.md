@@ -20,6 +20,13 @@ You can pair **Export/Import** (a manual safety copy) with *either* of the other
 |:---:|:---:|
 | ![Info](../screenshots/data-statistics.png) | ![Cloud Backup](../screenshots/data-cloud.png) |
 
+## Resource use (Info tab)
+
+The **Info** sub-tab has a **Resource use** block showing what this script costs your browser:
+
+- **CPU** is measured: the time the script's own code ran (its timers, chat hooks, watchers and the virtual cam drawing), as a share of one processor core. It is shown as **CPU, % of single core** for the last minute, the last 10 minutes and the time since the page loaded. Drawing and the site's own work are not counted.
+- **Memory** cannot be measured per script by a browser. The block shows the chat page's whole JavaScript memory (Chrome only) and the data the script itself keeps. For a firm answer, switch the script off and watch the tab in the browser's Task Manager (Shift+Esc in Chrome).
+
 ---
 
 ## Quick comparison
