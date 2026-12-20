@@ -6,7 +6,8 @@
 
 | Button | What it reads | Also runs by itself |
 |---|---|---|
-| **Rescan Friends List** | Your Stars list and your Fans list | At login, if 12 or more hours have passed |
+| **Rescan Stars** | Your Stars list | At login, if 12 or more hours have passed |
+| **Rescan Fans** | Your Fans list | At login, if 12 or more hours have passed |
 | **Rescan You Block** | The site's Blocked Users page | At login |
 | **Refresh Block You** | Redraws who blocks you. The chat server sends this list live, so it can't be fetched on demand | — |
 

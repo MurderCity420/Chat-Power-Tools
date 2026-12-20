@@ -14,7 +14,7 @@ One table, one row per person. Click a row to open that person's settings under 
 |---|---|
 | **Name** | Their name, a member / guest / mod badge and a colored left edge by status. Click the name to open their profile in a new tab. Hover it to see former names. |
 | **Room** | Which room they are in right now (**-** if offline). Click a room to go there. |
-| **Fav** | Three icons, drawn as an outline when they do not apply and filled in when they do: a yellow **star** for a **Star** (someone on your Stars list on the site), a red **heart** for a **Fan** (someone on your Fans list), and a blue **bookmark** that you click to make them a **Favorite**. |
+| **Fav** | Three icons, drawn as an outline when they do not apply and filled in when they do: a yellow **star** for a **Star** (someone on your Stars list on the site; click it to add or remove them on the site, which asks first before removing), a red **heart** for a **Fan** (someone on your Fans list), and a blue **bookmark** that you click to make them a **Favorite**. |
 | **Ignore** | A button that opens the Ignore / Block pop-up (below). |
 | **Color** | Two small swatches for their chat and user list highlight colors. Click one to change it. |
 
