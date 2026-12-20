@@ -1,6 +1,6 @@
 # What's new
 
-## December 2026 (version 0.6.47)
+## December 2026 (version 0.6.53)
 
 ### New: the Users tab
 - **One table for everyone you manage**: favorites, Stars, Fans, ignored and blocked people, with their room, colors, **nicknames**, **language** and **notes**. Search by name, nickname or note, and filter by Online, Stars, Fans, Favorites, Ignored or Blocked.
@@ -17,6 +17,13 @@
 - **Fan Mail templates** can use **[name]** and **[nickname]**. If you stored more than one nickname for someone, one is picked at random each time.
 - **Random choices** in square brackets, such as **[friend | homey | silly]** or **[😶‍🌫️|💩|🔭]**, send one of the options each time. They work in Fan Mail, main chat, IMs and auto replies.
 - [How to use them](docs/automations.md#text-variables).
+
+### Virtual Cam styles
+- A new **Gothic** style, and twelve **holiday** styles: New Year, Lunar New Year, Valentine's Day, St Patrick's Day, Easter, Independence Day (US), Pride, Halloween, Thanksgiving, Diwali, Hanukkah and Christmas, each with its own decorations.
+- The **Editor** button next to the Style list opens a pop-up that changes a whole style: text size, font and color for the title, name and detail lines, background color and picture, and border color, width, corners and opacity, with a button to go back to the original look.
+- The layout's background color and picture are now a **Background** widget at the back of the layers (the old row above the list is gone; existing layouts were converted). The Style list is wider, and the Editor button no longer sits against the scroll bar.
+- A new **Border** widget draws a band, 10 pixels thick, round all four sides of the picture, in the style's background and pattern (the circuit board's animated tracks, the chalk dust, falling snow), with the style's frame (the candy-cane edge, the wood trim) on its inner edge. **Thickness** widens the band and moves the frame inward.
+- [More](docs/virtual-cam.md)
 
 ### Hide the user list column
 - A button after the gift in the top bar folds the user list and viewers column away. The chat column takes the space.

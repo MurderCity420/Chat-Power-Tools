@@ -53,8 +53,8 @@ The names in the editor's picture are made up, so you can see how a layout looks
 
 - **Template** — pick, rename, **+ New**, **Copy**, **Delete** and **Undo**.
 - **Default: use this when my cam turns on** — tick it on one layout and that layout goes on the cam by itself each time you switch your cam on, and when you pick CPT Virtual Cam in Webcam Settings. Only one layout can be the default. If you choose **Plain camera**, the default waits until you pick a layout or reload.
-- **Style** — 25 looks, from **Minimal** (the default) and **Neon** to **Comic**, **Casino Marquee**, **Chalkboard** and **Starship Console**.
-- **Background** — a color or a picture behind everything.
+- **Style** — 38 looks, from **Minimal** (the default) and **Neon** to **Comic**, **Casino Marquee**, **Chalkboard**, **Starship Console** and **Gothic**. Twelve are holiday styles, named **Holiday: …**: New Year, Lunar New Year, Valentine's Day, St Patrick's Day, Easter, Independence Day (US), Pride, Halloween, Thanksgiving, Diwali, Hanukkah and Christmas. They have their own decorations (falling snow or leaves, fireworks, lanterns and so on).
+- **Editor** (next to Style) — opens the style editor, a pop-up that changes a whole style at once. It has the same three sections as a widget: **Text Options** (overall size, font and colors, plus the **Title line**, **Name line** and **Detail line** each with their own size, color and font), **Background Options** (color, **Back picture**, opacity) and **Border Options** (color, width, corners and **Whole widget** opacity). Every widget that uses that style follows, and the layout behind the pop-up updates as you go. Anything you set on a single widget still wins. **Revert to default** brings the style's original look back.
 - **Layers** — what is on the layout. The top of the list is in front. Tick to show, use the arrows to reorder, and lock or delete.
 - **Placing** — drag a widget to move it and drag its yellow corner to resize. Arrow keys nudge it, **Delete** removes it, **Ctrl+Z** undoes.
 - **Options** — under the picture: **Text**, **Background** and **Border**, then the settings for that widget.
@@ -70,6 +70,8 @@ Changes to the layout that is on your cam reach viewers as you make them.
 | **Camera** | Your webcam: shape, crop, zoom and mirror |
 | **Countdown / clock** | A countdown, your time on cam, or the clock |
 | **Friend joins** | A friend or favorite entering your room. A tick box chooses whether the card says Friend or Favorite |
+| **Background** | A solid color, or a picture under **Back picture**, behind everything. It starts black, at the back of the list. Use an Image widget for a picture you want to place or crop. A layout's old background color and picture became a Background widget |
+| **Border** | A band 10 pixels thick round all four sides of the picture, filled with the style's background and its pattern (the circuit board's tracks with a running signal, the chalkboard's dust, gears, hearts, arches, falling snow or leaves). The style's own frame and decorations (the candy-cane edge, the wood trim) sit on the inner edge of the band. **Thickness** (under Border Options) widens the band, which moves the frame inward; make the box smaller to frame only part of the cam. A style with no frame (Minimal) gets a plain line |
 | **Image** | A picture of your own |
 | **Latest rating** | The latest rating |
 | **Latest tip** | The latest tip |
