@@ -1,6 +1,6 @@
 # What's new
 
-## December 2026 (version 0.6.45)
+## December 2026 (version 0.6.47)
 
 ### New: the Users tab
 - **One table for everyone you manage**: favorites, Stars, Fans, ignored and blocked people, with their room, colors, **nicknames**, **language** and **notes**. Search by name, nickname or note, and filter by Online, Stars, Fans, Favorites, Ignored or Blocked.
@@ -10,7 +10,7 @@
 - [How to use it](docs/users.md).
 
 - **Icons**: a yellow star for Stars, a red heart for Fans and a blue bookmark for Favs, drawn as an outline when off and filled when on. The filter reads **Favs**, and the list and filters use more of the panel.
-- **Click the star** to add someone to your Stars list on the site, or remove them (it asks first). The membership badge has its own column so names stay lined up.
+- **Click the star** to add someone to your Stars list on the site, or remove them (it asks first). The membership badge has its own column so names stay lined up: a blue **-** means no badge, a red **✕** means the profile was not found. The **Online** filter leaves out blocked people.
 - **Data → Scans** now has **Rescan Stars** and **Rescan Fans** buttons.
 
 ### Text variables
