@@ -149,6 +149,7 @@ In the **Trivia Chatters** room the bot (Braincircus) asks a question every so o
 Play music **in the same browser** as chat, and the song appears on your cam. There is nothing to install and no account to connect.
 
 - **Players:** YouTube Music, Spotify (web player), Amazon Music, SoundCloud, Apple Music, TIDAL, Deezer, Pandora and Bandcamp. Desktop apps and other browsers are not seen.
+- **Show** picks what is shown and in what order: Service - Artist - Song, Service - Song - Artist, Artist - Song, or Song - Artist. The service goes in the small heading line ("NOW PLAYING · SPOTIFY"); the other two are the name line and the detail line.
 - **Regular YouTube** is left out unless you tick **Include regular YouTube**. With it ticked, any video you watch can show on your cam.
 - The widget hides when you pause or close the music tab. With several players going, the one you started last wins.
 - **Seconds** = 0 keeps it up while a song plays. A number shows it for that long at each new song.

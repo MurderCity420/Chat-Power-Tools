@@ -1,5 +1,10 @@
 # What's new
 
+## December 2026 (version 0.6.59)
+
+- Virtual Cam, Now playing: a **Show** list picks what is shown and in what order (Service - Artist - Song, Service - Song - Artist, Artist - Song, Song - Artist).
+- Virtual Cam, Roll / slots: the long Auto-Booms note is gone from the options (it is in the Virtual Cam docs).
+
 ## December 2026 (version 0.6.58)
 
 ### New: the Users tab
