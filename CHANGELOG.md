@@ -1,6 +1,6 @@
 # What's new
 
-## December 2026 (version 0.6.53)
+## December 2026 (version 0.6.58)
 
 ### New: the Users tab
 - **One table for everyone you manage**: favorites, Stars, Fans, ignored and blocked people, with their room, colors, **nicknames**, **language** and **notes**. Search by name, nickname or note, and filter by Online, Stars, Fans, Favorites, Ignored or Blocked.
@@ -24,6 +24,10 @@
 - The layout's background color and picture are now a **Background** widget at the back of the layers (the old row above the list is gone; existing layouts were converted). The Style list is wider, and the Editor button no longer sits against the scroll bar.
 - A new **Border** widget draws a band, 10 pixels thick, round all four sides of the picture, in the style's background and pattern (the circuit board's animated tracks, the chalk dust, falling snow), with the style's frame (the candy-cane edge, the wood trim) on its inner edge. **Thickness** widens the band and moves the frame inward.
 - [More](docs/virtual-cam.md)
+
+### Settings → Chat
+- **Tip rain**: Lighter (new default), Full or Off, for when the site's gold and money rain slows chat.
+- **King bid sound**: the site's trumpets are quieter by default (volume 50, adjustable, and kept as you set it), or pick one of nine Royal sounds made by CPT (bells, choir, organ, orchestra, harp, harpsichord, drums, coronation, jewels; about as long and loud as the trumpets, and not horns), a short alert chime, or none.
 
 ### Hide the user list column
 - A button after the gift in the top bar folds the user list and viewers column away. The chat column takes the space.
