@@ -171,4 +171,23 @@ With the feature enabled, open a user's profile → **Fan Mail** on the site. A 
 
 ---
 
+## Text variables
+
+These work in Fan Mail templates and subjects. The first two are filled in from the person you are writing to:
+
+| Write | You get |
+|---|---|
+| `[name]` | Their name |
+| `[nickname]` | One of the nicknames you stored for them on [Users → Management](users.md), picked at random each time. Their name if you stored none. |
+
+**Random choices** work in Fan Mail, in main chat, in IMs and in auto replies. Put the options between square brackets and separate them with `|`. One is picked each time you send:
+
+- `[friend | homey | silly]` sends one of the three words.
+- `[😶‍🌫️|💩|🔭]` sends one of the three smileys.
+- `hey [name], [hi|hello|yo]!` mixes them.
+
+Spaces around an option are ignored. Text in square brackets with no `|` is left as it is.
+
+---
+
 > ⚠️ Auto booms and Auto reply post to **main chat** automatically. Overusing chat automations can get you muted by the site — the built-in delays help, but use sensible messages.

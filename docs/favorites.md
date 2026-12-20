@@ -13,7 +13,7 @@ Who is a favorite is managed on **[Users → Management](users.md)**, not here �
 
 ## Adding favorites
 
-On **Users → Management**, type a username, choose **as Favorite** and click **Add**, or click the ☆ in a person's **Fav** column. You can also use the in-chat menu: click a user's name/avatar and choose **FAVORITE**. Click the ★ again to remove them.
+On **Users → Management**, type a username, choose **as Favorite** and click **Add**, or click the bookmark in a person's **Fav** column. You can also use the in-chat menu: click a user's name/avatar and choose **FAVORITE**. Click the bookmark again to remove them.
 
 **Example:** add `rileyfox` as a favorite, and their messages and user-list row are highlighted from then on:
 

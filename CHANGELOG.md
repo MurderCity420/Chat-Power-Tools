@@ -1,6 +1,6 @@
 # What's new
 
-## December 2026 (version 0.6.39)
+## December 2026 (version 0.6.42)
 
 ### New: the Users tab
 - **One table for everyone you manage**: favorites, Stars, Fans, ignored and blocked people, with their room, colors, **nicknames**, **language** and **notes**. Search by name, nickname or note, and filter by Online, Stars, Fans, Favorites, Ignored or Blocked.
@@ -8,6 +8,13 @@
 - **Fans** are now read from the site the same way as Stars, with a **Fans filter** and a green dot. Notes follow the site: a block note for blocked people, a Star note, a Fan note, or both for someone who is both. They are saved on the site's own note boxes too.
 - The Users tab holds **Management, Favorites, Blocks** and **Viewers**. The old Ignored tab is gone; its **Display Mode** is now in Settings → Interface. Favorites shows the chat and user list highlight one above the other.
 - [How to use it](docs/users.md).
+
+- **Icons**: a yellow star for Stars, a red heart for Fans and a blue bookmark for Favs, drawn as an outline when off and filled when on. The filter reads **Favs**, and the list and filters use more of the panel.
+
+### Text variables
+- **Fan Mail templates** can use **[name]** and **[nickname]**. If you stored more than one nickname for someone, one is picked at random each time.
+- **Random choices** in square brackets, such as **[friend | homey | silly]** or **[😶‍🌫️|💩|🔭]**, send one of the options each time. They work in Fan Mail, main chat, IMs and auto replies.
+- [How to use them](docs/automations.md#text-variables).
 
 ### Hide the user list column
 - A button after the gift in the top bar folds the user list and viewers column away. The chat column takes the space.
