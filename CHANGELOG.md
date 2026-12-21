@@ -1,5 +1,9 @@
 # What's new
 
+## December 2026 (version 0.6.60)
+
+- Users tab: the Online filter now also leaves out anyone you ignore at any level (Alerts, Chat, or the other ignore options), as well as blocked people.
+
 ## December 2026 (version 0.6.59)
 
 - Virtual Cam, Now playing: a **Show** list picks what is shown and in what order (Service - Artist - Song, Service - Song - Artist, Artist - Song, Song - Artist).
