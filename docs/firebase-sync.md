@@ -20,7 +20,9 @@ It lives on the **Data** tab, under **Google Firebase sync**.
 | Favorites | Hashid, friend-relationship IDs |
 | Custom colors & aliases | Friend flag (rebuilt from your Stars list) |
 | Rename history & UIDs | Country |
-| General settings (toggles, preferences) | Firebase credentials *(device-local, never uploaded)* |
+| Nicknames, language, CPT notes, ignore options (hide tickers / hide in user list) and favorite colors from the Users tab | Star and Fan notes *(they live on the site; a rescan brings them back)* |
+| General settings (toggles, preferences, Virtual Cam layouts and styles, tip rain, King Bid sound) | Firebase credentials *(device-local, never uploaded)* |
+| | DeepL key, today's Virtual Cam token totals and the camera chosen on this PC, the Virtual Cam BRB picture, temp-block timers |
 
 **Guests are never synced** — their accounts are temporary and their IDs get recycled.
 

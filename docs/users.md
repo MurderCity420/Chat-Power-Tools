@@ -38,7 +38,10 @@ Someone who is fully blocked has the other options switched off, since the site 
 ### One person's settings
 
 - **Nicknames** — names you call them (separate with commas). Only you see these. The search box finds people by nickname.
-- **Language** — **Auto** reads the language from their profile, or pick one yourself. Used by [chat translation](features.md).
+- **Language** — **Auto** works it out from the Languages and Country lines on their profile, or pick one yourself. Used by [chat translation](features.md). The order it follows:
+  1. Outside the US, UK, Canada and Australia: the first listed language that is not English. English, and joke entries like "alien" or "sarcasm", are skipped.
+  2. Inside those four: English if it is listed (even next to another language). A listed language is used only when English is not.
+  3. Nothing usable listed: the main language of their country (for example Brazil gives Portuguese, the US gives English).
 - **Notes** — see below.
 - **Former names** — earlier names we know they used.
 - **Status** — online or not, and member, guest or mod.

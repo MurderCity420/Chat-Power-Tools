@@ -1,5 +1,13 @@
 # What's new
 
+## December 2026 (version 0.6.62)
+
+- Firebase sync: nicknames, language, CPT notes, the ignore options (hide tickers, hide in user list) and favorite colors now sync across your devices, along with everything else in your settings. The ones you already have are sent the first time you log in with this version. Things that only make sense on one PC (the DeepL key, today's token totals, the chosen camera) stay local.
+
+## December 2026 (version 0.6.61)
+
+- Users tab: **Auto** language now also uses the person's country. Someone from Brazil with no language listed gets Portuguese, and someone from the US with none gets English. People in the US, UK, Canada and Australia get English when it is listed, and elsewhere English and joke entries are skipped.
+
 ## December 2026 (version 0.6.60)
 
 - Users tab: the Online filter now also leaves out anyone you ignore at any level (Alerts, Chat, or the other ignore options), as well as blocked people.
