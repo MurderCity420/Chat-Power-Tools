@@ -1,5 +1,9 @@
 # What's new
 
+## December 2026 (version 0.6.63)
+
+- Media previews now work in IMs too: picture, post and video links from trusted sites show as a small preview in every IM you are in (not just the main chat), including the Multi-IM panel, dock and pop-out window. Click one to view or play it. It uses the same "Show media previews" setting.
+
 ## December 2026 (version 0.6.62)
 
 - Firebase sync: nicknames, language, CPT notes, the ignore options (hide tickers, hide in user list) and favorite colors now sync across your devices, along with everything else in your settings. The ones you already have are sent the first time you log in with this version. Things that only make sense on one PC (the DeepL key, today's token totals, the chosen camera) stay local.

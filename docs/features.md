@@ -25,7 +25,7 @@
 
 **Settings → Features**:
 
-- **Show media previews in chat** — picture links from [trusted sites](#image-links-and-trusted-sites) and [social media links](#social-media-posts-and-videos) show a small preview with the link above it.
+- **Show media previews in chat and IMs** — picture links from [trusted sites](#image-links-and-trusted-sites) and [social media links](#social-media-posts-and-videos) show a small preview with the link above it. This works in the main chat and in every IM you are in, yours and other people's, including the Multi-IM panel, dock and pop-out window.
 - **Bulk Mail Manager** — checkboxes plus Bulk Delete / Bulk Move on the site's Mail page.
 - **Holiday color effects** — holiday colors on usernames on special days. The holiday icon and tooltip stay either way.
 - **Fan Mail template picker** — templates and subjects for fan mail. See [Automations → Fan mail](automations.md#fan-mail).
