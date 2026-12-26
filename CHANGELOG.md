@@ -1,5 +1,11 @@
 # What's new
 
+## December 2026 (version 0.6.64)
+
+- Users → Management: opening or closing a person, or editing a field, no longer jumps the list back to the top.
+- Auto language: when a profile lists several languages (for example English, Spanish and Portuguese), the one that matches their country is used. If none match, it stays Auto (not set).
+- Viewers tab: anyone who opens an IM to you is now logged ("IM joined" and "IM left", with how long they stayed).
+
 ## December 2026 (version 0.6.63)
 
 - Media previews now work in IMs too: picture, post and video links from trusted sites show as a small preview in every IM you are in (not just the main chat), including the Multi-IM panel, dock and pop-out window. Click one to view or play it. It uses the same "Show media previews" setting.

@@ -30,7 +30,7 @@ This is the first thing to grab when reporting a problem — open the tab, **Dow
 
 ## The Viewers log
 
-**Users → Viewers** lists who watched your cam, when they started and stopped, and why. Kept 3 days, with **Refresh**, **Download .txt**, **Clear log**, and **↑ Push / ↓ Pull Viewers** when Firebase is on.
+**Users → Viewers** lists who watched your cam, when they started and stopped, and why. It also lists everyone who opens an IM to you: "IM joined" when they come in and "IM left" (with how long they stayed) when they close it. Kept 3 days, with **Refresh**, **Download .txt**, **Clear log**, and **↑ Push / ↓ Pull Viewers** when Firebase is on.
 
 | Users → Viewers |
 |:---:|
